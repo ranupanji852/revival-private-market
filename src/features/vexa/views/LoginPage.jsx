@@ -4,6 +4,7 @@ import { Loader2, ShieldCheck, Sparkles, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '../lib/auth';
 import { Link, useRouter } from '../lib/router';
 import { VexaImage } from '../components/VexaImage';
+import {supabase} from '@/integrations/supabase/client';
 function GoogleLogoSvg() {
     return (<svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
       <path fill="var(--vexa-tone-61)" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
@@ -17,6 +18,14 @@ export function LoginPage({ initialMode = 'login' }) {
     const { navigate } = useRouter();
     const [submitting, setSubmitting] = useState(false);
     const [errorMsg, setErrorMsg] = useState('');
+    const [email,setEmail]=useState('');const [password,setPassword]=useState('');const [emailMode,setEmailMode]=useState(initialMode);const [notice,setNotice]=useState('');
+    async function submitEmail(e){e.preventDefault();setSubmitting(true);setErrorMsg('');setNotice('');try{
+      const options={emailRedirectTo:window.location.origin+'/reset-password'};
+      const result=emailMode==='register'?await supabase.auth.signUp({email,password,options}):await supabase.auth.signInWithPassword({email,password});
+      if(result.error)throw result.error;if(result.data.session)navigate('/dashboard');else setNotice('Periksa email Anda untuk verifikasi, lalu pilih kata sandi.');
+    }catch(e){setErrorMsg(e.message||'Gagal masuk.')}finally{setSubmitting(false)}}
+    async function sendSetup(){setErrorMsg('');if(!email){setErrorMsg('Masukkan alamat email Anda.');return;}setSubmitting(true);try{const {error}=await supabase.auth.signInWithOtp({email,options:{emailRedirectTo:window.location.origin+'/reset-password'}});if(error)throw error;setNotice('Periksa email Anda untuk verifikasi dan pengaturan kata sandi.');}catch(e){setErrorMsg(e.message)}finally{setSubmitting(false)}}
+
     useEffect(() => {
         setErrorMsg('');
     }, [initialMode]);
@@ -34,7 +43,7 @@ export function LoginPage({ initialMode = 'login' }) {
                 setErrorMsg(res.message);
             }
             else {
-                navigate('/dashboard');
+                // The confirmed session effect handles navigation.
             }
         }
         finally {
@@ -65,14 +74,14 @@ export function LoginPage({ initialMode = 'login' }) {
           <div className="max-w-xl w-full flex flex-col">
             <VexaImage src="/assets/img/e6e68a908b6b_princess-chara-1.webp" alt="princess chara" className="self-center w-[210px] h-[210px] object-contain relative z-10 pointer-events-none"/>
 
-            <div className="bg-foreground rounded-md px-6 sm:px-9 py-12 sm:py-16 relative -translate-y-24 sm:-translate-y-28 shadow-2xl border border-ink/10">
+            <div className="bg-foreground rounded-md px-6 sm:px-9 py-12 sm:py-16 relative shadow-2xl border border-ink/10">
               <div className="flex flex-col gap-y-5 items-stretch">
                 <div className="text-center space-y-1.5">
                   <p className="text-3xl font-semibold text-vexa-tone-40">
                     {initialMode === 'register' ? 'Daftar / Masuk' : 'Login VexaGame'}
                   </p>
                   <p className="text-xs text-neutral-500">
-                    Autentikasi aman terhubung ke Server Lovable Cloud
+                    Masuk ke akun VexaGame
                   </p>
                 </div>
 
@@ -87,6 +96,16 @@ export function LoginPage({ initialMode = 'login' }) {
                   </span>
                 </VexaControl>
 
+                {notice&&<p className="text-sm text-success-rich-700" role="status">{notice}</p>}
+                <form onSubmit={submitEmail} className="space-y-3">
+                  <label className="block text-sm text-vexa-tone-40">Email<input type="email" autoComplete="email" required value={email} onChange={e=>setEmail(e.target.value)} className="mt-1 w-full rounded-md border border-neutral-300 px-3 py-2 text-vexa-tone-40 bg-foreground"/></label>
+                  <label className="block text-sm text-vexa-tone-40">Kata sandi<input type="password" autoComplete={emailMode==='register'?'new-password':'current-password'} required minLength={8} value={password} onChange={e=>setPassword(e.target.value)} className="mt-1 w-full rounded-md border border-neutral-300 px-3 py-2 text-vexa-tone-40 bg-foreground"/></label>
+                  <VexaControl disabled={submitting} type="submit" className="w-full rounded-md vexa-btn-gradient py-3 font-semibold text-foreground">{emailMode==='register'?'Daftar dengan Email':'Masuk dengan Email'}</VexaControl>
+                </form>
+                <div className="flex flex-wrap justify-between gap-3 text-xs text-vexa-tone-40">
+                  <VexaControl type="button" onClick={()=>setEmailMode(emailMode==='register'?'login':'register')}>{emailMode==='register'?'Sudah punya akun? Masuk':'Daftar akun baru'}</VexaControl>
+                  <VexaControl type="button" disabled={submitting} onClick={sendSetup}>Verifikasi email / Atur ulang kata sandi</VexaControl>
+                </div>
                 <div className="rounded-lg bg-neutral-50 border border-neutral-200 p-4 space-y-2.5 text-xs text-neutral-700">
                   <div className="flex items-start gap-2">
                     <Sparkles className="w-4 h-4 text-primary shrink-0 mt-0.5"/>

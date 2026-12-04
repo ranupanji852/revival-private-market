@@ -22,6 +22,7 @@ import { Route as OrderRouteImport } from './routes/order'
 import { Route as ProdukRouteImport } from './routes/produk'
 import { Route as RegisterRouteImport } from './routes/register'
 import { Route as ResellerRouteImport } from './routes/reseller'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as BeliAkunIndexRouteImport } from './routes/beli-akun.index'
 import { Route as BeliAkunGameRouteImport } from './routes/beli-akun.$game'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -105,6 +106,11 @@ const RegisterRoute = RegisterRouteImport.update({
 const ResellerRoute = ResellerRouteImport.update({
   id: '/reseller',
   path: '/reseller',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BeliAkunIndexRoute = BeliAkunIndexRouteImport.update({
@@ -217,6 +223,7 @@ export interface FileRoutesByFullPath {
   '/produk': typeof ProdukRoute
   '/register': typeof RegisterRoute
   '/reseller': typeof ResellerRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/beli-akun/$game': typeof BeliAkunGameRouteWithChildren
   '/blog/$articleSlug': typeof BlogArticleSlugRoute
   '/dashboard/affiliate': typeof DashboardAffiliateRoute
@@ -248,6 +255,7 @@ export interface FileRoutesByTo {
   '/produk': typeof ProdukRoute
   '/register': typeof RegisterRoute
   '/reseller': typeof ResellerRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/blog/$articleSlug': typeof BlogArticleSlugRoute
   '/dashboard/affiliate': typeof DashboardAffiliateRoute
   '/dashboard/deposit': typeof DashboardDepositRoute
@@ -282,6 +290,7 @@ export interface FileRoutesById {
   '/produk': typeof ProdukRoute
   '/register': typeof RegisterRoute
   '/reseller': typeof ResellerRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/beli-akun/$game': typeof BeliAkunGameRouteWithChildren
   '/blog/$articleSlug': typeof BlogArticleSlugRoute
   '/dashboard/affiliate': typeof DashboardAffiliateRoute
@@ -318,6 +327,7 @@ export interface FileRouteTypes {
     | '/produk'
     | '/register'
     | '/reseller'
+    | '/reset-password'
     | '/beli-akun/$game'
     | '/blog/$articleSlug'
     | '/dashboard/affiliate'
@@ -349,6 +359,7 @@ export interface FileRouteTypes {
     | '/produk'
     | '/register'
     | '/reseller'
+    | '/reset-password'
     | '/blog/$articleSlug'
     | '/dashboard/affiliate'
     | '/dashboard/deposit'
@@ -382,6 +393,7 @@ export interface FileRouteTypes {
     | '/produk'
     | '/register'
     | '/reseller'
+    | '/reset-password'
     | '/beli-akun/$game'
     | '/blog/$articleSlug'
     | '/dashboard/affiliate'
@@ -417,6 +429,7 @@ export interface RootRouteChildren {
   ProdukRoute: typeof ProdukRoute
   RegisterRoute: typeof RegisterRoute
   ResellerRoute: typeof ResellerRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
   JokiSlugRoute: typeof JokiSlugRoute
   PageKebijakanPrivasiRoute: typeof PageKebijakanPrivasiRoute
   PageSyaratDanKetentuanRoute: typeof PageSyaratDanKetentuanRoute
@@ -515,6 +528,13 @@ declare module '@tanstack/react-router' {
       path: '/reseller'
       fullPath: '/reseller'
       preLoaderRoute: typeof ResellerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/beli-akun/': {
@@ -733,6 +753,7 @@ const rootRouteChildren: RootRouteChildren = {
   ProdukRoute: ProdukRoute,
   RegisterRoute: RegisterRoute,
   ResellerRoute: ResellerRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
   JokiSlugRoute: JokiSlugRoute,
   PageKebijakanPrivasiRoute: PageKebijakanPrivasiRoute,
   PageSyaratDanKetentuanRoute: PageSyaratDanKetentuanRoute,

@@ -142,7 +142,7 @@ export function Header() {
           <div className="flex items-center gap-5">
             <Link href="/" className="shrink-0">
               <picture>
-                <source media="(min-width: 768px)" srcSet="/__l5e/assets-v1/b4685c25-c19a-410b-9e16-930c4a14e783/685ad2173f59_vexagame-logo-animated.webp"/>
+                
                 <VexaImage src="/__l5e/assets-v1/4b93242d-41d4-418d-838c-0cd0c1404569/2bba9d47b912_vexagame-logo.webp" alt="VexaGame Logo" className="w-[176px] h-auto"/>
               </picture>
             </Link>

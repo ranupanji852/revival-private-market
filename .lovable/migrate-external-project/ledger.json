@@ -3,50 +3,50 @@
     "capability": "code",
     "source": "React 19 / Vite custom router",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Convert to TanStack file routes"
+    "status": "verified",
+    "next_action": "All detected source pages migrated; tests and desktop/mobile browsing passed."
   },
   {
     "capability": "schema",
     "source": "Firebase Firestore rules",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Create Cloud schema and policies"
+    "status": "verified",
+    "next_action": "Cloud schema, grants, owner isolation and protected admin roles applied."
   },
   {
     "capability": "records",
     "source": "No Firebase export; bundled public catalog/accounts",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Import bundled catalog; request Firebase records"
+    "next_action": "190 filtered products and 340 listings preserved as bundled public baseline; existing Firebase orders, users, mutations and catalog overrides require exports."
   },
   {
     "capability": "auth identities",
     "source": "Firebase Google auth; no user export",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Request users with original IDs and verified emails"
+    "next_action": "Email verification/password setup implemented; import and existing-user linking require Firebase users and profiles with original IDs and unique emails."
   },
   {
     "capability": "authorization",
     "source": "Owner/admin Firestore rules",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Recreate server-controlled roles and private access"
+    "status": "verified",
+    "next_action": "Verified member invoice isolation from guests and another signed-in owner; admin CRUD verified with temporary test role, then removed."
   },
   {
     "capability": "uploaded file bytes",
     "source": "Bundled images; remote catalog images",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Upload bundled assets and check referenced images"
+    "status": "pending",
+    "next_action": "333 original asset pointers preserved; 779 referenced images absent from archive and not recoverable from public website require source files."
   },
   {
     "capability": "external providers",
     "source": "WhatsApp contact links; no live payment SDK calls",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Preserve contacts and verify links"
+    "status": "verified",
+    "next_action": "Source WhatsApp, social and contact links retained. No live payment, fulfillment, email, analytics or AI provider calls detected."
   },
   {
     "capability": "public endpoints",
@@ -59,8 +59,8 @@
     "capability": "callbacks",
     "source": "Firebase social callback",
     "outcome": "replace",
-    "status": "in_progress",
-    "next_action": "Managed Google auth"
+    "status": "pending",
+    "next_action": "Managed Google enabled and email setup page implemented; Google round-trip and real verification email/password setup require user interaction."
   },
   {
     "capability": "webhooks",
@@ -94,14 +94,14 @@
     "capability": "verification",
     "source": "Storefront, orders, wallet, admin",
     "outcome": "verify",
-    "status": "in_progress",
-    "next_action": "Exercise public and signed-in flows"
+    "status": "pending",
+    "next_action": "Build OK, 5 tests pass; member and guest create/read, profile update, wallet simulation and admin CRUD verified. Imported-user verification awaits exports."
   },
   {
     "capability": "payments and fulfillment",
     "source": "Source simulated payment confirmation and wallet deposits",
     "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Retain source behavior; no live payment/fulfillment provider present"
+    "status": "verified",
+    "next_action": "Source simulation preserved and verified; no real payment collection or game delivery was present in the archive."
   }
 ]

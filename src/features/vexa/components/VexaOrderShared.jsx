@@ -449,8 +449,7 @@ export function ConfirmOrderModal({ open, onClose, onConfirmPaid, simulatedPaid,
               </div>
             </div>
             {!user && (<p className="text-[11px] text-warning-300/90">
-                Mode Tamu: pesanan disimpan di browser ini. Login Google agar pesanan berikutnya
-                tersimpan permanen di server.
+                Mode Tamu: pesanan tersimpan di Cloud dan hanya dapat dibuka dari browser ini.
               </p>)}
             <div className="flex gap-2.5">
               <Link href="/order" className="flex-1 py-2.5 rounded-md border border-foreground/25 text-xs sm:text-sm font-semibold hover:bg-foreground/10 text-center">
