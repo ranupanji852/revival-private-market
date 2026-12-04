@@ -8,6 +8,13 @@
       "when": 1796388182938,
       "tag": "0000_vexa_cloud_data_and_access",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796392642723,
+      "tag": "0001_restrict_catalog_tables_to_admins",
+      "breakpoints": true
     }
   ]
 }
