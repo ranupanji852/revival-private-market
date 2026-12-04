@@ -10,33 +10,418 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AffiliateRouteImport } from './routes/affiliate'
+import { Route as AkunRouteImport } from './routes/akun'
+import { Route as BeliAkunRouteImport } from './routes/beli-akun'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as ErrorRouteImport } from './routes/error'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as OrderRouteImport } from './routes/order'
+import { Route as ProdukRouteImport } from './routes/produk'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as ResellerRouteImport } from './routes/reseller'
+import { Route as BeliAkunIndexRouteImport } from './routes/beli-akun.index'
+import { Route as BeliAkunGameRouteImport } from './routes/beli-akun.$game'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogArticleSlugRouteImport } from './routes/blog.$articleSlug'
+import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as DashboardAffiliateRouteImport } from './routes/dashboard.affiliate'
+import { Route as DashboardDepositRouteImport } from './routes/dashboard.deposit'
+import { Route as DashboardMutasiRouteImport } from './routes/dashboard.mutasi'
+import { Route as DashboardOrderRouteImport } from './routes/dashboard.order'
+import { Route as DashboardProdukAdminRouteImport } from './routes/dashboard.produk-admin'
+import { Route as DashboardProfileRouteImport } from './routes/dashboard.profile'
+import { Route as DashboardSettingsRouteImport } from './routes/dashboard.settings'
+import { Route as JokiSlugRouteImport } from './routes/joki.$slug'
+import { Route as PageKebijakanPrivasiRouteImport } from './routes/page.kebijakan-privasi'
+import { Route as PageSyaratDanKetentuanRouteImport } from './routes/page.syarat-dan-ketentuan'
+import { Route as PageTentangKamiRouteImport } from './routes/page.tentang-kami'
+import { Route as TopupSlugRouteImport } from './routes/topup.$slug'
+import { Route as BeliAkunGameIndexRouteImport } from './routes/beli-akun.$game.index'
+import { Route as BeliAkunGameAccountSlugRouteImport } from './routes/beli-akun.$game.$accountSlug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AffiliateRoute = AffiliateRouteImport.update({
+  id: '/affiliate',
+  path: '/affiliate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AkunRoute = AkunRouteImport.update({
+  id: '/akun',
+  path: '/akun',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeliAkunRoute = BeliAkunRouteImport.update({
+  id: '/beli-akun',
+  path: '/beli-akun',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardRoute = DashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErrorRoute = ErrorRouteImport.update({
+  id: '/error',
+  path: '/error',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrderRoute = OrderRouteImport.update({
+  id: '/order',
+  path: '/order',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProdukRoute = ProdukRouteImport.update({
+  id: '/produk',
+  path: '/produk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResellerRoute = ResellerRouteImport.update({
+  id: '/reseller',
+  path: '/reseller',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeliAkunIndexRoute = BeliAkunIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BeliAkunRoute,
+} as any)
+const BeliAkunGameRoute = BeliAkunGameRouteImport.update({
+  id: '/$game',
+  path: '/$game',
+  getParentRoute: () => BeliAkunRoute,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BlogRoute,
+} as any)
+const BlogArticleSlugRoute = BlogArticleSlugRouteImport.update({
+  id: '/$articleSlug',
+  path: '/$articleSlug',
+  getParentRoute: () => BlogRoute,
+} as any)
+const DashboardIndexRoute = DashboardIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardAffiliateRoute = DashboardAffiliateRouteImport.update({
+  id: '/affiliate',
+  path: '/affiliate',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardDepositRoute = DashboardDepositRouteImport.update({
+  id: '/deposit',
+  path: '/deposit',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardMutasiRoute = DashboardMutasiRouteImport.update({
+  id: '/mutasi',
+  path: '/mutasi',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardOrderRoute = DashboardOrderRouteImport.update({
+  id: '/order',
+  path: '/order',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardProdukAdminRoute = DashboardProdukAdminRouteImport.update({
+  id: '/produk-admin',
+  path: '/produk-admin',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardProfileRoute = DashboardProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardSettingsRoute = DashboardSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const JokiSlugRoute = JokiSlugRouteImport.update({
+  id: '/joki/$slug',
+  path: '/joki/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PageKebijakanPrivasiRoute = PageKebijakanPrivasiRouteImport.update({
+  id: '/page/kebijakan-privasi',
+  path: '/page/kebijakan-privasi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PageSyaratDanKetentuanRoute = PageSyaratDanKetentuanRouteImport.update({
+  id: '/page/syarat-dan-ketentuan',
+  path: '/page/syarat-dan-ketentuan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PageTentangKamiRoute = PageTentangKamiRouteImport.update({
+  id: '/page/tentang-kami',
+  path: '/page/tentang-kami',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TopupSlugRoute = TopupSlugRouteImport.update({
+  id: '/topup/$slug',
+  path: '/topup/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeliAkunGameIndexRoute = BeliAkunGameIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BeliAkunGameRoute,
+} as any)
+const BeliAkunGameAccountSlugRoute = BeliAkunGameAccountSlugRouteImport.update({
+  id: '/$accountSlug',
+  path: '/$accountSlug',
+  getParentRoute: () => BeliAkunGameRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/affiliate': typeof AffiliateRoute
+  '/akun': typeof AkunRoute
+  '/beli-akun': typeof BeliAkunRouteWithChildren
+  '/blog': typeof BlogRouteWithChildren
+  '/dashboard': typeof DashboardRouteWithChildren
+  '/error': typeof ErrorRoute
+  '/login': typeof LoginRoute
+  '/order': typeof OrderRoute
+  '/produk': typeof ProdukRoute
+  '/register': typeof RegisterRoute
+  '/reseller': typeof ResellerRoute
+  '/beli-akun/$game': typeof BeliAkunGameRouteWithChildren
+  '/blog/$articleSlug': typeof BlogArticleSlugRoute
+  '/dashboard/affiliate': typeof DashboardAffiliateRoute
+  '/dashboard/deposit': typeof DashboardDepositRoute
+  '/dashboard/mutasi': typeof DashboardMutasiRoute
+  '/dashboard/order': typeof DashboardOrderRoute
+  '/dashboard/produk-admin': typeof DashboardProdukAdminRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/settings': typeof DashboardSettingsRoute
+  '/joki/$slug': typeof JokiSlugRoute
+  '/page/kebijakan-privasi': typeof PageKebijakanPrivasiRoute
+  '/page/syarat-dan-ketentuan': typeof PageSyaratDanKetentuanRoute
+  '/page/tentang-kami': typeof PageTentangKamiRoute
+  '/topup/$slug': typeof TopupSlugRoute
+  '/beli-akun/': typeof BeliAkunIndexRoute
+  '/blog/': typeof BlogIndexRoute
+  '/dashboard/': typeof DashboardIndexRoute
+  '/beli-akun/$game/$accountSlug': typeof BeliAkunGameAccountSlugRoute
+  '/beli-akun/$game/': typeof BeliAkunGameIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/affiliate': typeof AffiliateRoute
+  '/akun': typeof AkunRoute
+  '/error': typeof ErrorRoute
+  '/login': typeof LoginRoute
+  '/order': typeof OrderRoute
+  '/produk': typeof ProdukRoute
+  '/register': typeof RegisterRoute
+  '/reseller': typeof ResellerRoute
+  '/blog/$articleSlug': typeof BlogArticleSlugRoute
+  '/dashboard/affiliate': typeof DashboardAffiliateRoute
+  '/dashboard/deposit': typeof DashboardDepositRoute
+  '/dashboard/mutasi': typeof DashboardMutasiRoute
+  '/dashboard/order': typeof DashboardOrderRoute
+  '/dashboard/produk-admin': typeof DashboardProdukAdminRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/settings': typeof DashboardSettingsRoute
+  '/joki/$slug': typeof JokiSlugRoute
+  '/page/kebijakan-privasi': typeof PageKebijakanPrivasiRoute
+  '/page/syarat-dan-ketentuan': typeof PageSyaratDanKetentuanRoute
+  '/page/tentang-kami': typeof PageTentangKamiRoute
+  '/topup/$slug': typeof TopupSlugRoute
+  '/beli-akun': typeof BeliAkunIndexRoute
+  '/blog': typeof BlogIndexRoute
+  '/dashboard': typeof DashboardIndexRoute
+  '/beli-akun/$game/$accountSlug': typeof BeliAkunGameAccountSlugRoute
+  '/beli-akun/$game': typeof BeliAkunGameIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/affiliate': typeof AffiliateRoute
+  '/akun': typeof AkunRoute
+  '/beli-akun': typeof BeliAkunRouteWithChildren
+  '/blog': typeof BlogRouteWithChildren
+  '/dashboard': typeof DashboardRouteWithChildren
+  '/error': typeof ErrorRoute
+  '/login': typeof LoginRoute
+  '/order': typeof OrderRoute
+  '/produk': typeof ProdukRoute
+  '/register': typeof RegisterRoute
+  '/reseller': typeof ResellerRoute
+  '/beli-akun/$game': typeof BeliAkunGameRouteWithChildren
+  '/blog/$articleSlug': typeof BlogArticleSlugRoute
+  '/dashboard/affiliate': typeof DashboardAffiliateRoute
+  '/dashboard/deposit': typeof DashboardDepositRoute
+  '/dashboard/mutasi': typeof DashboardMutasiRoute
+  '/dashboard/order': typeof DashboardOrderRoute
+  '/dashboard/produk-admin': typeof DashboardProdukAdminRoute
+  '/dashboard/profile': typeof DashboardProfileRoute
+  '/dashboard/settings': typeof DashboardSettingsRoute
+  '/joki/$slug': typeof JokiSlugRoute
+  '/page/kebijakan-privasi': typeof PageKebijakanPrivasiRoute
+  '/page/syarat-dan-ketentuan': typeof PageSyaratDanKetentuanRoute
+  '/page/tentang-kami': typeof PageTentangKamiRoute
+  '/topup/$slug': typeof TopupSlugRoute
+  '/beli-akun/': typeof BeliAkunIndexRoute
+  '/blog/': typeof BlogIndexRoute
+  '/dashboard/': typeof DashboardIndexRoute
+  '/beli-akun/$game/$accountSlug': typeof BeliAkunGameAccountSlugRoute
+  '/beli-akun/$game/': typeof BeliAkunGameIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/affiliate'
+    | '/akun'
+    | '/beli-akun'
+    | '/blog'
+    | '/dashboard'
+    | '/error'
+    | '/login'
+    | '/order'
+    | '/produk'
+    | '/register'
+    | '/reseller'
+    | '/beli-akun/$game'
+    | '/blog/$articleSlug'
+    | '/dashboard/affiliate'
+    | '/dashboard/deposit'
+    | '/dashboard/mutasi'
+    | '/dashboard/order'
+    | '/dashboard/produk-admin'
+    | '/dashboard/profile'
+    | '/dashboard/settings'
+    | '/joki/$slug'
+    | '/page/kebijakan-privasi'
+    | '/page/syarat-dan-ketentuan'
+    | '/page/tentang-kami'
+    | '/topup/$slug'
+    | '/beli-akun/'
+    | '/blog/'
+    | '/dashboard/'
+    | '/beli-akun/$game/$accountSlug'
+    | '/beli-akun/$game/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/admin'
+    | '/affiliate'
+    | '/akun'
+    | '/error'
+    | '/login'
+    | '/order'
+    | '/produk'
+    | '/register'
+    | '/reseller'
+    | '/blog/$articleSlug'
+    | '/dashboard/affiliate'
+    | '/dashboard/deposit'
+    | '/dashboard/mutasi'
+    | '/dashboard/order'
+    | '/dashboard/produk-admin'
+    | '/dashboard/profile'
+    | '/dashboard/settings'
+    | '/joki/$slug'
+    | '/page/kebijakan-privasi'
+    | '/page/syarat-dan-ketentuan'
+    | '/page/tentang-kami'
+    | '/topup/$slug'
+    | '/beli-akun'
+    | '/blog'
+    | '/dashboard'
+    | '/beli-akun/$game/$accountSlug'
+    | '/beli-akun/$game'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/affiliate'
+    | '/akun'
+    | '/beli-akun'
+    | '/blog'
+    | '/dashboard'
+    | '/error'
+    | '/login'
+    | '/order'
+    | '/produk'
+    | '/register'
+    | '/reseller'
+    | '/beli-akun/$game'
+    | '/blog/$articleSlug'
+    | '/dashboard/affiliate'
+    | '/dashboard/deposit'
+    | '/dashboard/mutasi'
+    | '/dashboard/order'
+    | '/dashboard/produk-admin'
+    | '/dashboard/profile'
+    | '/dashboard/settings'
+    | '/joki/$slug'
+    | '/page/kebijakan-privasi'
+    | '/page/syarat-dan-ketentuan'
+    | '/page/tentang-kami'
+    | '/topup/$slug'
+    | '/beli-akun/'
+    | '/blog/'
+    | '/dashboard/'
+    | '/beli-akun/$game/$accountSlug'
+    | '/beli-akun/$game/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  AffiliateRoute: typeof AffiliateRoute
+  AkunRoute: typeof AkunRoute
+  BeliAkunRoute: typeof BeliAkunRouteWithChildren
+  BlogRoute: typeof BlogRouteWithChildren
+  DashboardRoute: typeof DashboardRouteWithChildren
+  ErrorRoute: typeof ErrorRoute
+  LoginRoute: typeof LoginRoute
+  OrderRoute: typeof OrderRoute
+  ProdukRoute: typeof ProdukRoute
+  RegisterRoute: typeof RegisterRoute
+  ResellerRoute: typeof ResellerRoute
+  JokiSlugRoute: typeof JokiSlugRoute
+  PageKebijakanPrivasiRoute: typeof PageKebijakanPrivasiRoute
+  PageSyaratDanKetentuanRoute: typeof PageSyaratDanKetentuanRoute
+  PageTentangKamiRoute: typeof PageTentangKamiRoute
+  TopupSlugRoute: typeof TopupSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +433,311 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/affiliate': {
+      id: '/affiliate'
+      path: '/affiliate'
+      fullPath: '/affiliate'
+      preLoaderRoute: typeof AffiliateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/akun': {
+      id: '/akun'
+      path: '/akun'
+      fullPath: '/akun'
+      preLoaderRoute: typeof AkunRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beli-akun': {
+      id: '/beli-akun'
+      path: '/beli-akun'
+      fullPath: '/beli-akun'
+      preLoaderRoute: typeof BeliAkunRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard': {
+      id: '/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/error': {
+      id: '/error'
+      path: '/error'
+      fullPath: '/error'
+      preLoaderRoute: typeof ErrorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/order': {
+      id: '/order'
+      path: '/order'
+      fullPath: '/order'
+      preLoaderRoute: typeof OrderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/produk': {
+      id: '/produk'
+      path: '/produk'
+      fullPath: '/produk'
+      preLoaderRoute: typeof ProdukRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reseller': {
+      id: '/reseller'
+      path: '/reseller'
+      fullPath: '/reseller'
+      preLoaderRoute: typeof ResellerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beli-akun/': {
+      id: '/beli-akun/'
+      path: '/'
+      fullPath: '/beli-akun/'
+      preLoaderRoute: typeof BeliAkunIndexRouteImport
+      parentRoute: typeof BeliAkunRoute
+    }
+    '/beli-akun/$game': {
+      id: '/beli-akun/$game'
+      path: '/$game'
+      fullPath: '/beli-akun/$game'
+      preLoaderRoute: typeof BeliAkunGameRouteImport
+      parentRoute: typeof BeliAkunRoute
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/blog/$articleSlug': {
+      id: '/blog/$articleSlug'
+      path: '/$articleSlug'
+      fullPath: '/blog/$articleSlug'
+      preLoaderRoute: typeof BlogArticleSlugRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/dashboard/': {
+      id: '/dashboard/'
+      path: '/'
+      fullPath: '/dashboard/'
+      preLoaderRoute: typeof DashboardIndexRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/affiliate': {
+      id: '/dashboard/affiliate'
+      path: '/affiliate'
+      fullPath: '/dashboard/affiliate'
+      preLoaderRoute: typeof DashboardAffiliateRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/deposit': {
+      id: '/dashboard/deposit'
+      path: '/deposit'
+      fullPath: '/dashboard/deposit'
+      preLoaderRoute: typeof DashboardDepositRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/mutasi': {
+      id: '/dashboard/mutasi'
+      path: '/mutasi'
+      fullPath: '/dashboard/mutasi'
+      preLoaderRoute: typeof DashboardMutasiRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/order': {
+      id: '/dashboard/order'
+      path: '/order'
+      fullPath: '/dashboard/order'
+      preLoaderRoute: typeof DashboardOrderRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/produk-admin': {
+      id: '/dashboard/produk-admin'
+      path: '/produk-admin'
+      fullPath: '/dashboard/produk-admin'
+      preLoaderRoute: typeof DashboardProdukAdminRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/profile': {
+      id: '/dashboard/profile'
+      path: '/profile'
+      fullPath: '/dashboard/profile'
+      preLoaderRoute: typeof DashboardProfileRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/settings': {
+      id: '/dashboard/settings'
+      path: '/settings'
+      fullPath: '/dashboard/settings'
+      preLoaderRoute: typeof DashboardSettingsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/joki/$slug': {
+      id: '/joki/$slug'
+      path: '/joki/$slug'
+      fullPath: '/joki/$slug'
+      preLoaderRoute: typeof JokiSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/page/kebijakan-privasi': {
+      id: '/page/kebijakan-privasi'
+      path: '/page/kebijakan-privasi'
+      fullPath: '/page/kebijakan-privasi'
+      preLoaderRoute: typeof PageKebijakanPrivasiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/page/syarat-dan-ketentuan': {
+      id: '/page/syarat-dan-ketentuan'
+      path: '/page/syarat-dan-ketentuan'
+      fullPath: '/page/syarat-dan-ketentuan'
+      preLoaderRoute: typeof PageSyaratDanKetentuanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/page/tentang-kami': {
+      id: '/page/tentang-kami'
+      path: '/page/tentang-kami'
+      fullPath: '/page/tentang-kami'
+      preLoaderRoute: typeof PageTentangKamiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/topup/$slug': {
+      id: '/topup/$slug'
+      path: '/topup/$slug'
+      fullPath: '/topup/$slug'
+      preLoaderRoute: typeof TopupSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beli-akun/$game/': {
+      id: '/beli-akun/$game/'
+      path: '/'
+      fullPath: '/beli-akun/$game/'
+      preLoaderRoute: typeof BeliAkunGameIndexRouteImport
+      parentRoute: typeof BeliAkunGameRoute
+    }
+    '/beli-akun/$game/$accountSlug': {
+      id: '/beli-akun/$game/$accountSlug'
+      path: '/$accountSlug'
+      fullPath: '/beli-akun/$game/$accountSlug'
+      preLoaderRoute: typeof BeliAkunGameAccountSlugRouteImport
+      parentRoute: typeof BeliAkunGameRoute
+    }
   }
 }
 
+interface BeliAkunGameRouteChildren {
+  BeliAkunGameAccountSlugRoute: typeof BeliAkunGameAccountSlugRoute
+  BeliAkunGameIndexRoute: typeof BeliAkunGameIndexRoute
+}
+
+const BeliAkunGameRouteChildren: BeliAkunGameRouteChildren = {
+  BeliAkunGameAccountSlugRoute: BeliAkunGameAccountSlugRoute,
+  BeliAkunGameIndexRoute: BeliAkunGameIndexRoute,
+}
+
+const BeliAkunGameRouteWithChildren = BeliAkunGameRoute._addFileChildren(
+  BeliAkunGameRouteChildren,
+)
+
+interface BeliAkunRouteChildren {
+  BeliAkunGameRoute: typeof BeliAkunGameRouteWithChildren
+  BeliAkunIndexRoute: typeof BeliAkunIndexRoute
+}
+
+const BeliAkunRouteChildren: BeliAkunRouteChildren = {
+  BeliAkunGameRoute: BeliAkunGameRouteWithChildren,
+  BeliAkunIndexRoute: BeliAkunIndexRoute,
+}
+
+const BeliAkunRouteWithChildren = BeliAkunRoute._addFileChildren(
+  BeliAkunRouteChildren,
+)
+
+interface BlogRouteChildren {
+  BlogArticleSlugRoute: typeof BlogArticleSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
+}
+
+const BlogRouteChildren: BlogRouteChildren = {
+  BlogArticleSlugRoute: BlogArticleSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
+}
+
+const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
+
+interface DashboardRouteChildren {
+  DashboardAffiliateRoute: typeof DashboardAffiliateRoute
+  DashboardDepositRoute: typeof DashboardDepositRoute
+  DashboardMutasiRoute: typeof DashboardMutasiRoute
+  DashboardOrderRoute: typeof DashboardOrderRoute
+  DashboardProdukAdminRoute: typeof DashboardProdukAdminRoute
+  DashboardProfileRoute: typeof DashboardProfileRoute
+  DashboardSettingsRoute: typeof DashboardSettingsRoute
+  DashboardIndexRoute: typeof DashboardIndexRoute
+}
+
+const DashboardRouteChildren: DashboardRouteChildren = {
+  DashboardAffiliateRoute: DashboardAffiliateRoute,
+  DashboardDepositRoute: DashboardDepositRoute,
+  DashboardMutasiRoute: DashboardMutasiRoute,
+  DashboardOrderRoute: DashboardOrderRoute,
+  DashboardProdukAdminRoute: DashboardProdukAdminRoute,
+  DashboardProfileRoute: DashboardProfileRoute,
+  DashboardSettingsRoute: DashboardSettingsRoute,
+  DashboardIndexRoute: DashboardIndexRoute,
+}
+
+const DashboardRouteWithChildren = DashboardRoute._addFileChildren(
+  DashboardRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  AffiliateRoute: AffiliateRoute,
+  AkunRoute: AkunRoute,
+  BeliAkunRoute: BeliAkunRouteWithChildren,
+  BlogRoute: BlogRouteWithChildren,
+  DashboardRoute: DashboardRouteWithChildren,
+  ErrorRoute: ErrorRoute,
+  LoginRoute: LoginRoute,
+  OrderRoute: OrderRoute,
+  ProdukRoute: ProdukRoute,
+  RegisterRoute: RegisterRoute,
+  ResellerRoute: ResellerRoute,
+  JokiSlugRoute: JokiSlugRoute,
+  PageKebijakanPrivasiRoute: PageKebijakanPrivasiRoute,
+  PageSyaratDanKetentuanRoute: PageSyaratDanKetentuanRoute,
+  PageTentangKamiRoute: PageTentangKamiRoute,
+  TopupSlugRoute: TopupSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

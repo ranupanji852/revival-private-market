@@ -1,23 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import {createFileRoute} from '@tanstack/react-router';
+import {HomePage} from '@/features/vexa/views/HomePage';
+import {vexaHead} from '@/lib/vexa-head';
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+export const Route=createFileRoute('/')({head:()=>vexaHead('Top Up Game, Jual Beli Akun & Joki','Top up game, akun bergaransi dan joki dengan harga terbaik di VexaGame.'),component:Page});
+function Page(){return <HomePage/>;}

@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796388182938,
+      "tag": "0000_vexa_cloud_data_and_access",
+      "breakpoints": true
+    }
+  ]
+}

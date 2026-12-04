@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Migrated application
+- Keep the imported storefront views in `src/features/vexa`, with TanStack file routes composing them; this preserves the source experience without its browser-only router.
+- Preserve source JavaScript views with `allowJs` and keep new server boundaries in TypeScript; this avoids weakening the target's strict TypeScript configuration.
+- Store catalog changes in Cloud over the bundled, filtered public baseline; reset removes overrides without erasing the source catalog.
+- Use Cloud RLS for member data and hashed high-entropy guest capabilities for guest invoices; invoice numbers alone must never expose private order details.
+- Keep the source payment and deposit simulation distinct from live payments; the archive has no live gateway or fulfillment integration.
+- Link imported identities only through verified email ownership and the protected identity mapping; roles must remain server controlled.

@@ -1,0 +1,12 @@
+import {useEffect,useState} from 'react';
+import {supabase} from '@/integrations/supabase/client';
+import {guestOrders} from '@/lib/vexa.functions';
+import {useAuth} from './auth';
+import {sanitizeOrderForFirestore,sanitizeOrderId} from './validation';
+function token(){let t=localStorage.getItem('vexa_guest_capability');if(!t){t=crypto.randomUUID()+crypto.randomUUID();localStorage.setItem('vexa_guest_capability',t)}return t}
+function normalize(row){return {...row.payload,id:row.id,status:row.status,createdAt:row.created_at}}
+function notify(){window.dispatchEvent(new Event('vexa-orders-updated'))}
+export function useOrders(){const {user,authReady}=useAuth();const [orders,setOrders]=useState([]),[loading,setLoading]=useState(true);useEffect(()=>{if(!authReady)return;let active=true;const load=async()=>{try{let rows;if(user){const {data,error}=await supabase.from('orders').select('id,payload,status,created_at').order('created_at',{ascending:false});if(error)throw error;rows=data??[]}else rows=await guestOrders({data:{token:token(),action:'list'}});if(active)setOrders(rows.map(normalize))}catch{if(active)setOrders([])}finally{if(active)setLoading(false)}};void load();window.addEventListener('vexa-orders-updated',load);return()=>{active=false;window.removeEventListener('vexa-orders-updated',load)}},[user?.id,authReady]);return {orders,loading}}
+export async function saveOrder(order){const {data}=await supabase.auth.getSession();const uid=data.session?.user.id;if(uid){const clean=sanitizeOrderForFirestore(order,uid);const {error}=await supabase.from('orders').insert({id:clean.id,user_id:uid,payload:clean,status:'Menunggu Pembayaran'});if(error)throw new Error('Gagal membuat pesanan.')}else await guestOrders({data:{token:token(),action:'save',order}});notify();return order}
+export async function updateOrderStatus(id,status){const {data}=await supabase.auth.getSession();if(data.session){const {error}=await supabase.from('orders').update({status}).eq('id',sanitizeOrderId(id));if(error)throw new Error('Gagal memperbarui pesanan.')}else await guestOrders({data:{token:token(),action:'status',id:sanitizeOrderId(id),status}});notify()}
+export async function findServerOrderById(id){const {data}=await supabase.auth.getSession();let rows;if(data.session){const res=await supabase.from('orders').select('id,payload,status,created_at').eq('id',sanitizeOrderId(id));rows=res.data??[]}else rows=await guestOrders({data:{token:token(),action:'find',id:sanitizeOrderId(id)}});return rows[0]?normalize(rows[0]):null}
