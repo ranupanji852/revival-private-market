@@ -65,6 +65,7 @@
   "warnings": [
     "No customer records or auth export",
     "Source payment/deposit flow is simulated, not live",
-    "779 referenced image bytes missing"
+    "736 originally absent images recovered from Google Studio/source URLs; all product and account image references restored",
+    "43 non-catalog article/avatar image references still lack original source URLs"
   ]
 }

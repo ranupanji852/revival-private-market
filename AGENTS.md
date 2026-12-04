@@ -36,3 +36,4 @@ use the editor.
 - Use Cloud RLS for member data and hashed high-entropy guest capabilities for guest invoices; invoice numbers alone must never expose private order details.
 - Keep the source payment and deposit simulation distinct from live payments; the archive has no live gateway or fulfillment integration.
 - Link imported identities only through verified email ownership and the protected identity mapping; roles must remain server controlled.
+- Resolve imported image paths through the asset-pointer registry by exact source filename, including CSS image backgrounds; this preserves listing identity without substituting unrelated screenshots.

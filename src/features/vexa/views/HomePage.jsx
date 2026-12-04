@@ -7,6 +7,7 @@ import { Link, useRouter } from '../lib/router';
 import { getAccountsByGame, getAllCatalogProducts, getMergedCatalogMap, resolveProductHref, useCatalogVersion, } from '../data/catalog';
 import { formatDateId, formatRupiah, stripHtml } from '../lib/format';
 import { VexaImage } from '../components/VexaImage';
+import { resolveVexaImage } from '../lib/images';
 import { RibbonTitle } from '../components/RibbonTitle';
 import { FaqAccordion } from '../components/FaqAccordion';
 const MEDIA_OUTLETS = [
@@ -369,7 +370,7 @@ export function HomePage() {
           {HOME_DATA.flashSales.map((fs) => (<div key={fs.id} className="w-[261px] lg:w-[375px] h-[100px] lg:h-[146px] shrink-0">
               <Link href={`/topup/${fs.product_slug}?product_item_id=${fs.id}`} className="relative overflow-hidden py-4 px-2 block h-full rounded-[10px] border border-brand-hot">
                 <div className="absolute inset-0 bg-cover bg-[length:100%_auto] bg-no-repeat" style={{
-                backgroundImage: fs.cover_url ? `url(${fs.cover_url})` : 'none',
+                backgroundImage: resolveVexaImage(fs.cover_url) ? `url(${resolveVexaImage(fs.cover_url)})` : 'none',
             }}/>
                 <div className={`absolute inset-0 ${fs.cover_url ? 'bg-ink/85' : 'bg-ink/60'}`}/>
 

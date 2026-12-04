@@ -39,7 +39,7 @@
     "source": "Bundled images; remote catalog images",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "333 original asset pointers preserved; 779 referenced images absent from archive and not recoverable from public website require source files."
+    "next_action": "333 previous assets plus 736 originals recovered using exact source URL SHA-1 identities from the deployed Google Studio bundle and source pages. All 394 previously absent account photo references and 294 catalog image references resolve; mobile/desktop listing-to-gallery and product rendering verified, 10 tests passed. Remaining 43 non-catalog references are article HTML images and one dashboard avatar without recoverable source URLs."
   },
   {
     "capability": "external providers",

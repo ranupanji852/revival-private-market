@@ -4,6 +4,9 @@
 - [x] Implement managed Google login and verified-email password setup with protected identity mapping.
 - [x] Verify mobile/desktop pages, guest/member checkout, profile writes, admin CRUD, and owner isolation.
 - [ ] Import existing Firebase profiles, users, orders, mutations, and catalog overrides (waiting for CSV/JSON exports).
-- [ ] Restore 779 images referenced but absent from the archive (waiting for original image files).
+- [x] Restore all missing product and account images by exact source identity: 736 recovered original assets, 394 account photo references and 294 catalog image references verified.
+- [x] Trace Google Studio discrepancy: its deployed bundle uses original remote image URLs; the supplied ZIP omitted their bytes and replaced the URLs with absent local paths.
+- [x] Recover original image URLs from the supplied Google Studio site and store their bytes in Lovable.
+- [ ] Restore 43 remaining non-catalog images (article HTML images and one dashboard avatar; original URLs absent from supplied ZIP and deployed Google Studio bundle).
 - [ ] Verify Google round-trip and an imported user's email verification/password setup (waiting for user sign-in and exports).
 - [ ] Publish and verify cutover (waiting for user publishing).
