@@ -1,6 +1,6 @@
 import { VexaControl } from '../components/VexaControl';
 import React, { useEffect, useMemo, useState } from 'react';
-import { ChevronRight, MessageCircle, X, AlertCircle } from 'lucide-react';
+import { ChevronRight, MessageCircle, X, AlertCircle, Star } from 'lucide-react';
 import { getAccountBySlug, getAccountPageMeta, getAccountsByGame, } from '../data/catalog';
 import { TOPUP_DATA } from '../data/topupData';
 import { Link } from '../lib/router';
@@ -225,63 +225,9 @@ export function AccountDetailPage({ game, accountSlug, }) {
             <ReviewSection withTitle rating={4.9}/>
           </VexaGlassCard>
 
-          <VexaGlassCard blur border shadow className="p-6 pb-10">
-            {pageMeta.productGuideHtml ? (<div className="text-xs sm:text-sm text-foreground/90 vexa-rich-text" dangerouslySetInnerHTML={{ __html: pageMeta.productGuideHtml }}/>) : (<>
-                <h2 className="text-lg font-extrabold text-foreground">🛡️ Beli akunnya sekarang juga!</h2>
-                <ol className="list-decimal pl-6 space-y-2 pt-4 text-sm text-foreground/90">
-                  {isML && (<>
-                      <li>
-                        <p className="font-semibold">Langsung Siap Main</p>
-                        <p className="text-sm text-foreground/80">
-                          Login via Moonton—cukup bind ke akunmu dan langsung main!
-                        </p>
-                      </li>
-                      <li>
-                        <p className="font-semibold">Skin &amp; Hero Lengkap</p>
-                        <p className="text-sm text-foreground/80">
-                          Koleksi ratusan skin spesial dan ratusan hero meta terkini.
-                        </p>
-                      </li>
-                    </>)}
-                  <li>
-                    <p className="font-semibold">Harga Kompetitif</p>
-                    <p className="text-sm text-foreground/80">
-                      Harga terbaik dengan diskon promo setiap hari untuk akun pilihan berkualitas.
-                    </p>
-                  </li>
-                  <li>
-                    <p className="font-semibold">Anti-Hackback Guarantee</p>
-                    <p className="text-sm text-foreground/80">
-                      Jaminan akun aman dari reclaim dengan garansi anti-hackback VexaGame.
-                    </p>
-                  </li>
-                </ol>
-              </>)}
-          </VexaGlassCard>
-
-          <VexaGlassCard blur border shadow className="p-6 pb-10">
-            <h2 className="text-lg font-extrabold text-foreground">🤝 Kenapa Beli Akun di Vexa</h2>
-            <ol className="list-decimal pl-6 space-y-2 pt-4 text-sm text-foreground/90">
-              <li>
-                <p className="font-semibold">Berpengalaman Bertahun-Tahun</p>
-                <p className="text-sm text-foreground/80">
-                  Marketplace game terpercaya yang telah membantu ribuan gamer setiap harinya.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">Layanan Pelanggan Responsif</p>
-                <p className="text-sm text-foreground/80">
-                  Chat WA CS 24/7 — negosiasi dan bantuan instan kapan saja.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">Pembayaran Fleksibel</p>
-                <p className="text-sm text-foreground/80">
-                  QRIS, GoPay, OVO, DANA &amp; transfer bank — transparan, tanpa biaya tersembunyi.
-                </p>
-              </li>
-            </ol>
-          </VexaGlassCard>
+          {[pageMeta.productGuideHtml, pageMeta.productRulesHtml].filter(Boolean).map((html, idx) => (<VexaGlassCard key={idx} blur border shadow className="p-6 pb-10">
+              <div className="text-xs sm:text-sm text-foreground/90 vexa-rich-text [&_iframe]:w-full [&_iframe]:aspect-video [&_iframe]:h-auto [&_iframe]:rounded-lg" dangerouslySetInnerHTML={{ __html: html }}/>
+            </VexaGlassCard>))}
         </div>
 
         {/* RIGHT COLUMN: Mobile Gallery, Specs & Description (J), Order Form */}
@@ -316,7 +262,7 @@ export function AccountDetailPage({ game, accountSlug, }) {
             {mlStats.length > 0 && (<div className="flex gap-4 pt-6 items-center flex-wrap tabular-nums">
                 {mlStats.map((stat, idx) => (<React.Fragment key={stat.label}>
                     <div className="flex flex-col gap-3 items-center">
-                      <WhiteCheckSvg />
+                      <Star className="w-4 h-4 fill-foreground text-foreground" aria-hidden="true"/>
                       <div className="text-xs flex flex-col items-center">
                         <p className="text-foreground/80">{stat.label}</p>
                         <p className="capitalize font-semibold text-foreground">{stat.value}</p>
@@ -384,7 +330,7 @@ export function AccountDetailPage({ game, accountSlug, }) {
               </FormRibbonSection>
 
               <FormRibbonSection title="Metode Pembayaran">
-                <PaymentMethodAccordion paymentMethods={paymentMethods} selectedPayment={selectedPayment} paymentAmount={subtotalAfterVoucher} onSelectPayment={setSelectedPayment} showVexaCredits={false}/>
+                <PaymentMethodAccordion paymentMethods={paymentMethods} selectedPayment={selectedPayment} paymentAmount={subtotalAfterVoucher} onSelectPayment={setSelectedPayment}/>
               </FormRibbonSection>
 
               <FormRibbonSection title="Masukkan Data Diri (Email dan Nomor WhatsApp)" gridClass="xl:grid-cols-2">
