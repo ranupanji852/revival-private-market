@@ -17,8 +17,8 @@ export default defineConfig({
   },
   vite: {
     server: {
-      // Allow the Vercel Sandbox preview host so the v0 preview isn't blocked.
-      allowedHosts: ["sb-791lt4hyvbs6.vercel.run"],
+      // A leading dot allows vercel.run and every subdomain, so any Vercel Sandbox preview host works.
+      allowedHosts: [".vercel.run"],
     },
   },
 });
