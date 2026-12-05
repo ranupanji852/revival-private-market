@@ -15,4 +15,10 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  vite: {
+    server: {
+      // Allow the Vercel Sandbox preview host so the v0 preview isn't blocked.
+      allowedHosts: ["sb-791lt4hyvbs6.vercel.run"],
+    },
+  },
 });
