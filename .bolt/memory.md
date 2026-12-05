@@ -2,8 +2,8 @@
 
 ## Product intent & audience
 
-- Imported Vite + React project; user goal was to get preview running after import (missing dependencies caused initial errors).
-- User communicates in Indonesian.
+- Imported Vite + React project; user's goal this turn: get preview running (believes build config in `.bolt/config.json` needed fixing).
+- User communicates in Indonesian; replies sent in Indonesian.
 
 ## Brand personality & voice
 
@@ -11,15 +11,18 @@
 
 ## Visual design & UX direction
 
-- No design context yet (no code/UI details seen this turn).
+- No design context yet (no UI details observed).
 
 ## Decisions, constraints & rationale
 
-- **Use Bun, not npm, for installs.** npm crashed internally resolving peer dependencies (vitest); project ships a `bun.lock`, so Bun install succeeded (541 packages).
-- `bun.lock` was regenerated to match this environment during install.
-- Project has 14 passing tests and passes TypeScript check; build succeeds.
+- **Use Bun, not npm, for installs.** npm crashed resolving peer dependencies (vitest); `bun.lock` shipped with project, Bun install succeeded (541 packages).
+- **`.bolt/config.json` does not exist and is not a real Bolt config mechanism** — explained to user that build/preview is governed by `package.json` and `vite.config.ts`. No changes made; preview should work as-is.
+- `vite.config.ts` is tailored for TanStack Start (project uses TanStack Start despite the vite-react framework label).
+- Verified previously: deps installed, build succeeds, 14 tests pass, TypeScript check clean.
+- Guided user to reload preview and report any error message if issues persist.
 
 ## Open questions & assumptions
 
-- Assumed no code fixes were needed; the reported errors stemmed solely from uninstalled dependencies (unverified against the user's original error message).
-- Unknown what the app actually does — product domain, pages, and features not yet observed.
+- App's actual domain, pages, and features still unobserved.
+- Whether preview now works for the user is unconfirmed; if errors persist, root cause is not `.bolt/config.json`.
+- Discrepancy between declared framework (vite-react) and TanStack Start config not yet clarified with user.
