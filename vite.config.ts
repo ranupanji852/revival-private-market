@@ -9,6 +9,10 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Images live in Lovable asset storage (/__l5e/assets-v1/*). Outside Lovable's own sandbox
+// (e.g. the v0/Vercel preview) the dev server proxies them from the published Lovable site.
+process.env.LOVABLE_PREVIEW_HOST ||= "revival-private-market.lovable.app";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
