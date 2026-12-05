@@ -1,4 +1,5 @@
 # Migration roadmap
+- [x] Align shared product-detail presentation, complete FAQs, descriptions from 184 top-up/joki reference pages, and payment logos; verify payment selection and FAQ readback on mobile and desktop (existing illustrated RF guide retained).
 - [x] Preserve storefront pages, catalog, account listings, blog, and supplied imagery.
 - [x] Move profiles, orders, wallet ledger, and admin catalog controls to Cloud.
 - [x] Implement managed Google login and verified-email password setup with protected identity mapping.

@@ -36,7 +36,7 @@ function ProductHeaderBlock({ name, subTitle, pictureUrl, rating, orderCount, cl
           <VexaImage src="/assets/img/98a2d0f84fdd_product-overlay.webp" alt="product overlay" className="absolute top-1 w-[90px] h-auto pointer-events-none"/>
         </div>
         <div className="text-center sm:text-left flex flex-col gap-2 grow sm:pl-4">
-          <h1 className="grow font-extrabold text-xl sm:text-2xl leading-8 text-foreground">{name}</h1>
+          <h2 className="grow font-extrabold text-xl sm:text-2xl leading-8 text-foreground">{name}</h2>
           <p className="text-xs text-neutral-300 font-medium">
             {subTitle || `Jaminan Top Up ${name} Paling Murah Se-Indonesia!`}
           </p>
@@ -453,7 +453,7 @@ export function TopUpPage({ slug }) {
                             setSelectedItem(item);
                             if (item.description)
                                 setItemDescModalOpen(true);
-                        }} className="relative snap-start snap-normal diamond-card group flex h-[205px] cursor-pointer items-center justify-center rounded-lg focus:outline-none hover:brightness-90 px-3">
+                        }} className="relative snap-start snap-normal diamond-card group flex h-[205px] cursor-pointer items-center justify-center rounded-xl focus:outline-none hover:brightness-90 px-3">
                                   <div className="flex flex-col items-center gap-y-2">
                                     {item.icon_url && (<VexaImage src={item.icon_url} alt="Item" className="w-12 h-12 object-contain"/>)}
                                     <p className="text-center text-xs font-medium lg:text-sm text-foreground line-clamp-2">
@@ -538,8 +538,8 @@ export function TopUpPage({ slug }) {
         </div>
 
         {/* Top Up Game Lainnya */}
-        {moreProducts.length > 0 && (<section className="pt-12 pb-6">
-            <RibbonTitle title="Top Up Game Lainnya" iconSrc="/__l5e/assets-v1/8fb0c068-907c-4326-a7c0-02dadf2f0e33/64a100a29f52_icon-user.webp"/>
+        {!isVoucherCat && moreProducts.length > 0 && (<section className="pt-12 pb-6">
+            <RibbonTitle title="Top Up Game Lainnya" iconSrc="/assets/img/cat_9a24d8bc7-GameController.svg"/>
             <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mt-4">
               {moreProducts.map((p) => (<Link key={p.id} href={resolveProductHref(p.slug)} className="vexa-topup-card flex flex-col justify-between gap-2.5 p-2.5 rounded-lg bg-glassy border-2 border-primary">
                   <VexaImage src={p.picture_url} alt={p.name} className="w-full aspect-square object-cover rounded-lg"/>
@@ -554,18 +554,15 @@ export function TopUpPage({ slug }) {
 
         {/* Product FAQ */}
         {productData.faqs && productData.faqs.length > 0 && (<section className="mt-14">
-            <div className="grid md:grid-cols-2 grid-cols-1 gap-8 items-start">
+            <RibbonTitle title="FAQ" iconSrc="/assets/img/e736ee070e40_question.svg"/>
+            <div className="grid md:grid-cols-2 grid-cols-1 gap-4 items-start mt-9">
               <div>
-                <h2 className="font-bold text-2xl sm:text-4xl leading-[125%]">
-                  Pertanyaan Seputar <br />
-                  <span className="text-brand-orange">{productData.name}</span>
-                </h2>
-                <p className="mt-3 text-xs sm:text-sm text-foreground/75 max-w-md">
-                  Informasi lengkap seputar proses pengisian, garansi legalitas, dan bantuan pesanan
-                  24/7.
-                </p>
+                <h3 className="font-bold text-2xl md:text-5xl leading-[130%]">
+                  Punya Pertanyaan? <br /> Kami Punya <br />
+                  <span className="text-brand-orange">Jawabannya</span>
+                </h3>
               </div>
-              <FaqAccordion items={productData.faqs.slice(0, 8)}/>
+              <FaqAccordion items={productData.faqs}/>
             </div>
           </section>)}
       </div>

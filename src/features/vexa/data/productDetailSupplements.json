@@ -1,0 +1,1464 @@
+{
+  "sausage-man": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Sausage Man?",
+        "answerHtml": "<div><p>Sausage Man adalah game battle royale bergaya kartun yang unik, dikembangkan oleh XD Entertainment. Kamu berperan sebagai karakter sosis yang lucu, terjun ke arena pertempuran, mencari senjata, dan bertahan hidup hingga jadi yang terakhir, dengan gameplay kocak dan penuh momen absurd khas battle royale santai.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa yang membuat Sausage Man beda dari game battle royale lain?",
+        "answerHtml": "<div><p>Selain grafis kartun yang ceria, Sausage Man punya fitur unik seperti karakter sosis yang bisa membesar dengan memakan jamur, menaiki bola raksasa, mengangkat sosis lawan yang sudah kalah, hingga bernyanyi pakai mikrofon dalam game, membuat suasana pertempuran terasa lebih santai dan menghibur dibanding battle royale pada umumnya.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa saja mode permainan di Sausage Man?",
+        "answerHtml": "<div><p>Mode utamanya adalah klasik battle royale hingga 100 pemain, dengan opsi solo, duo, atau squad, ditambah beberapa mode kasual dan event musiman dengan tema kocak khas game ini.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apa itu Top Up Sausage Man di Vexa Game?",
+        "answerHtml": "<div><p>Top Up Sausage Man di Vexa Game adalah layanan resmi pengisian Candy (mata uang premium) dan paket bundle lainnya. Diproses instan hanya dengan User ID.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah Top Up Sausage Man aman?",
+        "answerHtml": "<div><p>Sangat Aman &amp; Terpercaya! Vexa hanya memerlukan User ID kamu. Kami tidak pernah meminta password atau data login. Ribuan pemain sudah top up tanpa ada kasus banned.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana proses Top Up Sausage Man di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih paket Candy → Masukkan User ID → Bayar → Candy masuk secara instan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Informasi apa yang perlu disiapkan untuk top up?",
+        "answerHtml": "<div><p>Cukup User ID akun Sausage Man kamu, bisa dicek di menu Profil dalam game.</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Berapa lama proses top up Sausage Man?",
+        "answerHtml": "<div><p>Super cepat, biasanya masuk dalam 1–5 menit setelah pembayaran berhasil.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Apakah harus menonaktifkan 2FA saat top up?",
+        "answerHtml": "<div><p>Tidak perlu! Sistem kami hanya pakai User ID, jadi 2FA tetap aktif dan akun kamu aman.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana cara mengecek Candy sudah masuk?",
+        "answerHtml": "<div><p>Langsung buka game Sausage Man dan cek saldo Candy di menu utama atau toko.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Bagaimana jika Candy tidak masuk setelah top up?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan kirim screenshot bukti pembayaran + User ID. Kami akan proses refund atau isi ulang secepatnya.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Apakah ada garansi top up Sausage Man?",
+        "answerHtml": "<div><p>Ada Garansi Penuh. Jika gagal karena sistem kami, kami lakukan refund 100% atau pengisian ulang.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>Lengkap: GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, Kartu Kredit.</p><p><br/></p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Bisa top up Sausage Man untuk akun teman?",
+        "answerHtml": "<div><p>Bisa! Masukkan saja User ID teman kamu saat memesan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Untuk apa saja Candy digunakan?",
+        "answerHtml": "<div><p>Candy dipakai untuk membeli kostum unik untuk karaktermu, beberapa senjata dengan desain eksklusif, aksesoris dan emoticon khusus, serta membuka Supply Box berisi item kejutan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apa perbedaan Candy dengan mata uang lain di Sausage Man?",
+        "answerHtml": "<div><p>Candy adalah mata uang premium utama yang didapat lewat top up. Ada juga Cartridge dan Coupon yang biasanya bisa didapat gratis lewat menyelesaikan misi atau progress permainan, meski jumlahnya lebih terbatas dibanding Candy.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Paket apa yang paling recommended untuk top up?",
+        "answerHtml": "<div><p>Bundle Candy besar sangat worth it untuk membuka Season Pass Gold atau Premium yang berisi kostum dan item eksklusif, apalagi menjelang event kolaborasi kostum limited.</p><p><br/></p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Apakah Sausage Man bisa dimainkan gratis tanpa top up?",
+        "answerHtml": "<div><p>Bisa. Kamu tetap bisa main penuh secara kompetitif tanpa top up, karena Candy hanya dipakai untuk kosmetik seperti kostum dan emote, bukan senjata atau stat yang memengaruhi keseimbangan pertempuran.</p><p><br/></p></div>"
+      },
+      {
+        "id": 19,
+        "question": "Apakah ada minimal top up di Vexa Game?",
+        "answerHtml": "<div><p>Ada pilihan mulai dari nominal kecil hingga besar, sangat fleksibel sesuai kebutuhan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 20,
+        "question": "Kenapa harus Top Up Sausage Man di Vexa Game?",
+        "answerHtml": "<div><p>✅ Terpercaya — Ribuan pemain top up setiap hari</p><p>🌭 Layanan Lengkap — Candy &amp; Bundle Kostum</p><p>🔒 Aman, Legal &amp; Anti-Banned</p><p>💰 Harga Termurah &amp; Transparan</p><p>📞 CS Responsif 24/7</p><p>💳 Semua Metode Pembayaran Tersedia </p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up Sausage Man Murah di VexaGame</h2><div><p>Dalam Sausage Man, hasil pertandingan dipengaruhi oleh kemampuan membaca zona, memilih posisi, mengatur perlengkapan, dan menjaga koordinasi bersama squad. Pemain perlu bergerak cepat, memanfaatkan kondisi arena, serta menentukan waktu serangan agar mampu bertahan hingga fase akhir.</p><p>Melalui VexaGame, kamu dapat memenuhi kebutuhan Top Up Sausage Man untuk menunjang perkembangan akun dan menambah variasi tampilan selama bermain. Resource yang cukup membantu kamu melengkapi koleksi pilihan, mempersiapkan akun menjelang musim baru, serta mengikuti berbagai tema dan pembaruan di dalam game.</p><p>VexaGame hadir sebagai partner gaming bagi pemain Sausage Man di Indonesia. Bangun strategi bersama tim, kuasai setiap area pertempuran, tampil dengan gaya pilihanmu, dan raih lebih banyak kemenangan bersama VexaGame. </p><p><br/></p></div>"
+  },
+  "bstation-bilibili": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Bstation (Bilibili)?",
+        "answerHtml": "<div><p>Bstation (Bilibili) adalah platform resmi untuk menonton anime, donghua, drama, variety show, dan konten hiburan Asia lainnya, seperti One Piece, Naruto Shippuden, Demon Slayer, hingga Dragon Ball. Selain streaming, Bstation juga memiliki fitur komunitas, live streaming, dan sistem membership berbayar.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apakah Bstation (Bilibili) gratis?",
+        "answerHtml": "<div><p>Ya, Bstation bisa digunakan secara gratis dengan resolusi maksimal 720p dan disertai iklan. Namun untuk mengakses konten eksklusif, episode terbaru lebih cepat, resolusi hingga 4K, dan bebas iklan, kamu perlu berlangganan Premium atau membeli Coin.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa saja keuntungan berlangganan Bstation (Bilibili)?",
+        "answerHtml": "<div><p>Keuntungan utama berlangganan Premium adalah: menonton tanpa iklan, akses episode eksklusif lebih dulu, resolusi hingga 1080p/4K, download video offline, badge VIP, dan bonus Coin bulanan.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bagaimana cara menggunakan Bstation (Bilibili)?",
+        "answerHtml": "<div><p>Unduh aplikasi Bstation di Play Store / App Store → Daftar atau login akun → Cari anime atau konten yang diinginkan → Tonton secara streaming atau unduh untuk offline.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana cara menonton anime di Bstation?",
+        "answerHtml": "<div><p>Buka aplikasi → Masuk ke menu \"Anime\" atau cari judulnya → Pilih episode → Tonton dengan subtitle bahasa Indonesia atau pilihan bahasa lain yang tersedia.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Apakah saya bisa mengunduh video dari Bstation?",
+        "answerHtml": "<div><p>Ya, bisa. Fitur download tersedia untuk pengguna Premium, sehingga kamu bisa mengunduh video untuk ditonton offline kapan saja.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apa saja paket berlangganan yang ditawarkan Bstation?",
+        "answerHtml": "<div><p>Bstation menawarkan paket Premium mulai dari 7 hari, 30 hari, hingga 1 tahun, serta paket Coin untuk pembelian tiket episode atau konten berbayar.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Apa itu Top Up Bstation Bilibili di Vexa Game?",
+        "answerHtml": "<div><p>Top Up Bstation Bilibili di Vexa Game adalah layanan resmi dan cepat untuk pengisian Coin, Premium Membership, dan paket lainnya hanya dengan User ID / UID.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Apakah Top Up Bstation Bilibili aman?",
+        "answerHtml": "<div><p>Sangat Aman. Kami tidak meminta password atau data login. Transaksi terenkripsi dan telah melayani ribuan pengguna Bstation dengan aman.</p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana proses Top Up Bstation di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih paket Coin atau Premium → Masukkan User ID / UID → Bayar → Item masuk secara instan ke akun.</p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Informasi apa yang perlu disiapkan untuk top up?",
+        "answerHtml": "<div><p>Cukup User ID / UID akun Bstation kamu, bisa dilihat di menu Profil dalam aplikasi.</p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Berapa lama proses top up Bstation?",
+        "answerHtml": "<div><p>Biasanya 1–5 menit setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Apakah harus menonaktifkan 2FA saat top up?",
+        "answerHtml": "<div><p>Tidak perlu. Sistem kami hanya menggunakan User ID / UID, sehingga akun kamu tetap aman dengan semua keamanan aktif.</p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Bagaimana cara mengecek Coin atau Premium sudah masuk?",
+        "answerHtml": "<div><p>Buka aplikasi Bstation → cek status Premium atau saldo Coin di menu Profil.</p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Bagaimana jika Coin atau Premium tidak masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan screenshot bukti pembayaran + User ID. Kami akan proses refund atau isi ulang secepatnya.</p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apakah ada garansi jika top up gagal?",
+        "answerHtml": "<div><p>Ada Garansi Penuh dari Vexa Game. Jika ada kendala dari sistem kami, kami lakukan refund 100% atau pengisian ulang.</p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, dan Kartu Kredit.</p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Apa yang terjadi jika saya sudah Premium lalu top up paket baru?",
+        "answerHtml": "<div><p>Masa aktif Premium akan otomatis diperpanjang. Misalnya sisa 10 hari lalu tambah paket 30 hari, total masa aktif jadi 40 hari.</p></div>"
+      },
+      {
+        "id": 19,
+        "question": "Bagaimana cara membatalkan langganan Bstation?",
+        "answerHtml": "<div><p>Langganan Premium tidak bersifat auto-renewal dari pihak ketiga seperti Vexa, jadi otomatis berhenti di akhir periode tanpa perlu dibatalkan manual.</p></div>"
+      },
+      {
+        "id": 20,
+        "question": "Apa itu fitur Live Comment di Bstation?",
+        "answerHtml": "<div><p>Live Comment (弹幕 / Danmu) adalah fitur komentar real-time yang muncul di layar saat menonton video, membuat pengalaman menonton lebih interaktif dan seru, mirip gaya danmaku shooter.</p></div>"
+      },
+      {
+        "id": 21,
+        "question": "Bagaimana cara mengaktifkan atau menonaktifkan Live Comment?",
+        "answerHtml": "<div><p>Saat menonton video, ketuk layar → cari ikon komentar (gelembung) → aktifkan atau nonaktifkan sesuai keinginan.</p></div>"
+      },
+      {
+        "id": 22,
+        "question": "Apakah Bstation menyediakan subtitle?",
+        "answerHtml": "<div><p>Ya, sebagian besar anime dan konten menyediakan subtitle bahasa Indonesia, Inggris, dan bahasa lainnya.</p></div>"
+      },
+      {
+        "id": 23,
+        "question": "Kenapa saya tidak bisa login ke Bstation?",
+        "answerHtml": "<div><p>Biasanya karena masalah jaringan, akun diblokir sementara, atau server maintenance. Coba ganti jaringan atau tunggu beberapa saat.</p></div>"
+      },
+      {
+        "id": 24,
+        "question": "Bagaimana jika video di Bstation tidak bisa diputar?",
+        "answerHtml": "<div><p>Cek koneksi internet, bersihkan cache aplikasi, update aplikasi ke versi terbaru, atau restart HP.</p></div>"
+      },
+      {
+        "id": 25,
+        "question": "Kenapa harus Top Up Bstation di Vexa Game?",
+        "answerHtml": "<div><p>✅ Terpercaya &amp; Cepat</p><p>🎬 Harga Termurah</p><p>🔒 Aman &amp; Legal</p><p>📞 CS 24/7 Responsif</p><p>💳 Semua Metode Pembayaran Tersedia</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up Bstation Bilibili Murah di VexaGame</h2><div><p>Menikmati anime, donghua, drama, dan berbagai tayangan Asia di Bstation akan terasa lebih nyaman ketika akses hiburan dapat disesuaikan dengan kebiasaan menonton. Dukungan akun yang memadai dapat membantu pengguna mengikuti serial favorit, menikmati tayangan pilihan, serta menjelajahi lebih banyak konten tanpa mengganggu pengalaman menonton.</p><p>Melalui VexaGame, kamu dapat memenuhi kebutuhan Top Up Bstation Bilibili untuk mendukung aktivitas streaming dan hiburan digital sehari-hari. Pilihan produk yang tersedia dapat disesuaikan dengan kebutuhan, baik untuk mengikuti episode terbaru, menikmati tayangan dalam jangka waktu tertentu, maupun mendukung aktivitas lain di dalam platform Bstation.</p><p>VexaGame hadir sebagai partner hiburan digital bagi pengguna Indonesia yang ingin menikmati konten favorit dengan lebih leluasa. Siapkan daftar tontonanmu, temukan berbagai judul menarik, dan nikmati pengalaman menonton anime serta hiburan Asia bersama VexaGame. </p><p><br/></p></div>"
+  },
+  "telkomsel-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk Telkomsel apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan paket data dan kuota internet dengan berbagai ukuran dan masa aktif untuk nomor Telkomsel.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi paket data Telkomsel di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP Telkomsel, pilih nominal atau paket, lalu bayar. Paket langsung masuk ke nomor tujuan.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana kalau salah memasukkan nomor?",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau paket data belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi paket data Telkomsel di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Paket Data Telkomsel Murah dan Instan di Vexa Game</h2><div><p>Butuh kuota internet Telkomsel cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih paket, lalu bayar. Paket langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Beli paket data Telkomsel sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "xl-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk XL apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan paket data dan kuota internet dengan berbagai ukuran dan masa aktif untuk nomor XL.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi paket data XL di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP XL, pilih nominal atau paket, lalu bayar. Paket langsung masuk ke nomor tujuan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau paket data belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi paket data XL di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Paket Data XL Murah dan Instan di Vexa Game</h2><div><p>Butuh kuota internet XL cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih paket, lalu bayar. Paket langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Beli paket data XL sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "razer-gold": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Razer Gold?",
+        "answerHtml": "<div><p>Razer Gold adalah mata uang virtual universal yang terintegrasi dengan lebih dari 42.000 game dan konten hiburan digital, mulai dari Mobile Legends, PUBG Mobile, Steam, hingga langganan hiburan lainnya. Kamu cukup top up saldo Razer Gold sekali, lalu bisa dipakai untuk belanja di berbagai game tanpa perlu top up satu per satu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa bedanya Razer Gold dan Razer Silver?",
+        "answerHtml": "<div><p>Razer Gold adalah saldo yang kamu beli dan gunakan untuk transaksi. Razer Silver adalah poin loyalti yang kamu dapatkan setiap kali belanja pakai Razer Gold, dan bisa ditukar dengan produk Razer, gift voucher, atau game key tambahan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa itu Top Up Razer Gold di Vexa Game?",
+        "answerHtml": "<div><p>Top Up Razer Gold di Vexa Game adalah layanan resmi dan cepat untuk pengisian saldo Razer Gold sesuai nominal yang kamu pilih, berupa kode PIN yang bisa langsung diredeem ke akun Razer Gold kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apakah Top Up Razer Gold aman?",
+        "answerHtml": "<div><p>Sangat Aman. Kami tidak meminta password akun Razer Gold kamu. Transaksi terenkripsi dan sudah melayani ribuan pengguna dengan aman.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana proses Top Up Razer Gold di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih nominal Razer Gold → Lakukan pembayaran → Kode PIN dikirim ke kamu → Redeem PIN di akun Razer Gold untuk mengisi saldo wallet.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Apakah top up Razer Gold butuh User ID game tertentu?",
+        "answerHtml": "<div><p>Tidak. Razer Gold berbeda dari top up biasa karena kamu mengisi saldo wallet Razer Gold-mu sendiri terlebih dulu, baru setelah itu saldo tersebut dipakai untuk belanja di game pilihanmu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Berapa lama proses pengiriman kode PIN Razer Gold?",
+        "answerHtml": "<div><p>Biasanya 1–10 menit setelah pembayaran berhasil.</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Bagaimana cara redeem PIN Razer Gold ke wallet?",
+        "answerHtml": "<div><p>Login ke akun Razer Gold di gold.razer.com atau aplikasi Razer Gold → masukkan kode Serial Number dan PIN yang kamu terima → konfirmasi dengan kode OTP → saldo otomatis masuk ke wallet.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Bagaimana cara menggunakan saldo Razer Gold untuk top up game?",
+        "answerHtml": "<div><p>Buka game yang didukung Razer Gold → masuk ke menu pembelian item/Diamonds/UC → pilih Razer Gold sebagai metode pembayaran → konfirmasi transaksi menggunakan saldo wallet-mu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana jika kode PIN Razer Gold tidak bisa diredeem?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan screenshot bukti pembayaran + kode PIN. Kami akan proses penggantian kode atau refund.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Apakah ada garansi jika top up gagal?",
+        "answerHtml": "<div><p>Ada Garansi Penuh dari Vexa Game. Jika ada kendala dari sistem kami, kami lakukan refund 100% atau pengisian ulang.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, dan Kartu Kredit.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Apakah saldo Razer Gold bisa dicairkan jadi uang tunai?",
+        "answerHtml": "<div><p>Tidak bisa. Saldo Razer Gold hanya berfungsi sebagai kredit virtual untuk belanja konten game dan hiburan digital, bukan alat penyimpanan uang yang bisa ditarik ke rekening bank.</p><p><br/></p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Game apa saja yang mendukung pembayaran dengan Razer Gold?",
+        "answerHtml": "<div><p>Ribuan judul termasuk Mobile Legends: Bang Bang, PUBG Mobile, Steam Wallet, Ragnarok M: Eternal Love, Black Desert Online, dan Bigo Live, dengan daftar lengkap yang terus bertambah di katalog resmi Razer Gold.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Apakah harus beli Razer Gold sesuai region Indonesia?",
+        "answerHtml": "<div><p>Ya, penting untuk memastikan kamu membeli Razer Gold versi Indonesia agar kompatibel dengan akun Razer Gold wallet kamu, karena Razer Gold tersedia dalam versi region berbeda-beda.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apakah ada minimal top up di Vexa Game?",
+        "answerHtml": "<div><p>Ada pilihan mulai dari nominal kecil hingga besar, sangat fleksibel sesuai kebutuhan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Kenapa harus Top Up Razer Gold di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga lebih murah dibanding top up resmi</p><p>🎮 Berlaku untuk ribuan game &amp; konten digital</p><p>🔒 Aman tanpa perlu password akun</p><p>📞 CS Responsif 24/7</p><p>💰 Banyak pilihan nominal</p><p>💳 Semua metode pembayaran lokal tersedia </p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up Razer Gold Murah di VexaGame</h2><div><p>Razer Gold membantu kamu mengatur kebutuhan gaming melalui satu saldo digital untuk berbagai judul dan layanan hiburan. Dengan pengelolaan saldo yang tepat, kamu lebih mudah menyesuaikan pembelian berdasarkan prioritas, seperti item event, konten tambahan, membership, atau kebutuhan akun pada game yang sedang dimainkan.</p><p>Melalui VexaGame, kamu dapat memenuhi kebutuhan Top Up Razer Gold sesuai anggaran dan rencana penggunaan. Pilihan nominal yang beragam memberi keleluasaan untuk menyiapkan saldo sebelum event, promosi dalam game, perilisan konten baru, maupun pembelian digital lainnya dalam ekosistem Razer Gold.</p><p>VexaGame hadir sebagai partner gaming bagi pengguna Razer Gold di Indonesia. Atur kebutuhan digitalmu, pilih konten sesuai prioritas, kelola pengeluaran gaming dengan lebih terarah, dan nikmati akses ke berbagai game favorit bersama VexaGame. </p><p><br/></p></div>"
+  },
+  "indosat-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk Indosat apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan paket data dan kuota internet dengan berbagai ukuran dan masa aktif untuk nomor Indosat.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi paket data Indosat di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP Indosat, pilih nominal atau paket, lalu bayar. Paket langsung masuk ke nomor tujuan.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana kalau salah memasukkan nomor?",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau paket data belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi paket data Indosat di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Paket Data Indosat Murah dan Instan di Vexa Game</h2><div><p>Butuh kuota internet Indosat cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih paket, lalu bayar. Paket langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Beli paket data Indosat sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "axis-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu VexaGame?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">VexaGame adalah platform top-up game terjangkau, cepat, dan aman, yang telah dipercaya lebih dari 1.000 gamer di Indonesia sejak 2019</span></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja layanan yang disediakan?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Menawarkan layanan top-up game, pembelian akun, dan informasi seputar game populer seperti Free Fire, Genshin Impact, Mobile Legends, PUBG Mobile, serta komunitas gamers aktif</span></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apakah transaksi di VexaGame aman dan legal?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Semua produk di VexaGame dijamin legal dan bebas risiko banned atau peretasan</span></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Berapa lama proses top-up biasanya?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Proses transaksi berlangsung secara otomatis dalam hitungan menit dan tersedia 24 jam nonstop</span></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana cara melakukan top-up?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ikuti petunjuk yang tersedia di halaman “Topup”. Prosesnya mudah dan otomatis</span></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Metode pembayaran apa saja yang diterima?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Mendukung ShopeePay, OVO, DANA, berbagai bank (BNI, Permata, BCA, BRI, Mandiri), QRIS, dan Alfamart </span></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Adakah komunitas gamer yang bisa saya ikuti?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Terdapat komunitas aktif untuk mabar, diskusi, giveaway, turnamen, dan pengalaman menarik lainnya</span></p></div>"
+      }
+    ]
+  },
+  "smartfren-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk Smartfren apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan paket data dan kuota internet dengan berbagai ukuran dan masa aktif untuk nomor Smartfren.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi paket data Smartfren di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP Smartfren, pilih nominal atau paket, lalu bayar. Paket langsung masuk ke nomor tujuan.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana kalau salah memasukkan nomor?",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau paket data belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi paket data Smartfren di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Paket Data Smartfren Murah dan Instan di Vexa Game</h2><div><p>Butuh kuota internet Smartfren cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih paket, lalu bayar. Paket langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Beli paket data Smartfren sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "tri-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk Tri apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan paket data dan kuota internet dengan berbagai ukuran dan masa aktif untuk nomor Tri.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi paket data Tri di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP Tri, pilih nominal atau paket, lalu bayar. Paket langsung masuk ke nomor tujuan.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana kalau salah memasukkan nomor?",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau paket data belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi paket data Tri di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Paket Data Tri Murah dan Instan di Vexa Game</h2><div><p>Butuh kuota internet Tri cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih paket, lalu bayar. Paket langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Beli paket data Tri sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "by-u-paket-data": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu VexaGame?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">VexaGame adalah platform top-up game terjangkau, cepat, dan aman, yang telah dipercaya lebih dari 1.000 gamer di Indonesia sejak 2019</span></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja layanan yang disediakan?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Menawarkan layanan top-up game, pembelian akun, dan informasi seputar game populer seperti Free Fire, Genshin Impact, Mobile Legends, PUBG Mobile, serta komunitas gamers aktif</span></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apakah transaksi di VexaGame aman dan legal?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Semua produk di VexaGame dijamin legal dan bebas risiko banned atau peretasan</span></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Berapa lama proses top-up biasanya?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Proses transaksi berlangsung secara otomatis dalam hitungan menit dan tersedia 24 jam nonstop</span></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana cara melakukan top-up?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ikuti petunjuk yang tersedia di halaman “Topup”. Prosesnya mudah dan otomatis</span></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Metode pembayaran apa saja yang diterima?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Mendukung ShopeePay, OVO, DANA, berbagai bank (BNI, Permata, BCA, BRI, Mandiri), QRIS, dan Alfamart </span></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Adakah komunitas gamer yang bisa saya ikuti?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Terdapat komunitas aktif untuk mabar, diskusi, giveaway, turnamen, dan pengalaman menarik lainnya</span></p></div>"
+      }
+    ]
+  },
+  "axis-pulsa": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu AXIS?",
+        "answerHtml": "<div><p>AXIS adalah layanan telekomunikasi seluler di Indonesia yang menyediakan pulsa, paket internet, layanan telepon, SMS, dan berbagai kebutuhan digital untuk pengguna prabayar.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa itu Top Up AXIS di VexaGame?",
+        "answerHtml": "<div><p>Top Up AXIS di VexaGame adalah layanan pengisian pulsa ke nomor AXIS sesuai nominal yang tersedia pada halaman produk. Kamu hanya perlu memasukkan nomor tujuan, memilih nominal, lalu menyelesaikan pembayaran.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa saja kegunaan pulsa AXIS?",
+        "answerHtml": "<div><p>Pulsa AXIS dapat digunakan untuk melakukan panggilan, mengirim SMS, membeli paket internet, dan membayar layanan tertentu yang mendukung pemotongan pulsa.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apakah pengisian pulsa AXIS menambah masa aktif nomor?",
+        "answerHtml": "<div><p>Ya. Pengisian pulsa dapat menambah masa aktif kartu AXIS. Durasi tambahannya mengikuti nominal dan ketentuan yang berlaku dari AXIS.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana cara Top Up AXIS di VexaGame?",
+        "answerHtml": "<div><p>Pilih produk AXIS, masukkan nomor tujuan, pilih nominal pulsa, tentukan jumlah pembelian, pilih metode pembayaran, lalu selesaikan transaksi. Pulsa akan dikirim ke nomor yang kamu masukkan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Informasi apa yang perlu disiapkan?",
+        "answerHtml": "<div><p>Kamu hanya perlu menyiapkan nomor AXIS aktif yang akan menerima pulsa. Pastikan seluruh digit nomor sudah benar sebelum menyelesaikan pembayaran.</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah Top Up AXIS di VexaGame membutuhkan password atau kode OTP?",
+        "answerHtml": "<div><p>Tidak. Pengisian pulsa hanya menggunakan nomor tujuan. Kamu tidak perlu memasukkan password, PIN, atau kode OTP akun apa pun.</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Berapa lama proses pengisian pulsa AXIS?",
+        "answerHtml": "<div><p>Proses transaksi berjalan otomatis dan umumnya selesai dalam hitungan detik setelah pembayaran berhasil dikonfirmasi dan bisa dilakukan 24 jam.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Bagaimana cara mengecek pulsa AXIS setelah top up?",
+        "answerHtml": "<div><p>Kamu dapat mengecek saldo pulsa melalui aplikasi AXISNET atau menu layanan AXIS dengan kode dial *808#.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana cara mengecek masa aktif kartu AXIS?",
+        "answerHtml": "<div><p>Masa aktif dapat dilihat melalui aplikasi AXISNET. Kamu juga dapat mengirim SMS dengan format CEK ke 123 untuk melihat informasi pulsa dan masa aktif nomor.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Apakah pulsa AXIS dapat digunakan untuk membeli paket internet?",
+        "answerHtml": "<div><p>Ya. Pulsa utama dapat digunakan untuk membeli paket internet AXIS melalui aplikasi AXISNET atau menu pembelian paket yang tersedia pada layanan AXIS.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Apakah Top Up AXIS dapat dilakukan untuk nomor teman atau keluarga?",
+        "answerHtml": "<div><p>Bisa. Masukkan nomor AXIS milik teman atau keluarga sebagai nomor tujuan saat melakukan pemesanan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Apa yang terjadi jika nomor AXIS salah dimasukkan?",
+        "answerHtml": "<div><p>Pulsa berisiko terkirim ke nomor lain dan transaksi yang telah berhasil umumnya tidak dapat ditarik kembali. Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Bagaimana jika pulsa AXIS belum masuk?",
+        "answerHtml": "<div><p>Periksa kembali status pesanan dan pastikan nomor tujuan sudah benar. Jika transaksi tercatat berhasil tetapi pulsa belum diterima, hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Apakah ada garansi jika transaksi gagal?",
+        "answerHtml": "<div><p>Pesanan yang mengalami kendala akan diperiksa berdasarkan status pembayaran dan pengiriman produk. Tim VexaGame akan memberikan penyelesaian sesuai hasil pengecekan transaksi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>VexaGame mendukung Vexa Credits, QRIS, DANA, OVO, LinkAja, ShopeePay, Tokopedia, Alfamart, serta Virtual Account BCA, BNI, BRI, Mandiri, Permata, dan Maybank. Ketersediaan serta biaya admin mengikuti pilihan yang tampil saat pemesanan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Apakah Top Up AXIS tersedia selama 24 jam?",
+        "answerHtml": "<div><p>Sistem transaksi VexaGame tersedia untuk pemesanan selama 24 jam. Waktu penerimaan pulsa tetap mengikuti status pembayaran dan sistem operator.</p><p><br/></p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Apakah ada minimal Top Up AXIS di VexaGame?",
+        "answerHtml": "<div><p>Pilihan nominal mengikuti daftar item yang tersedia pada halaman produk AXIS. Kamu dapat memilih nominal sesuai kebutuhan dan anggaran.</p><p><br/></p></div>"
+      },
+      {
+        "id": 19,
+        "question": "Mengapa pembayaran berhasil tetapi pesanan masih diproses?",
+        "answerHtml": "<div><p>Kondisi tersebut dapat terjadi ketika sistem masih melakukan verifikasi pembayaran atau pengiriman ke operator. Hindari membuat pesanan kedua untuk nomor dan nominal yang sama sebelum status transaksi pertama selesai.</p><p><br/></p></div>"
+      },
+      {
+        "id": 20,
+        "question": "Kenapa harus Top Up AXIS di VexaGame?",
+        "answerHtml": "<div><p>VexaGame menyediakan proses pemesanan yang sederhana, pilihan pembayaran yang beragam, sistem transaksi otomatis, dan halaman pengecekan pesanan untuk memantau status pembelian. </p><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up AXIS Murah di VexaGame</h2><div><p>Pulsa tetap menjadi bagian penting untuk menjaga nomor AXIS siap digunakan dalam berbagai aktivitas harian. Saldo yang cukup membantu kamu mengatur kebutuhan komunikasi, mengaktifkan layanan pilihan, dan menjaga nomor tetap aktif sesuai kebiasaan penggunaan.</p><p>Melalui VexaGame, kamu dapat melakukan Top Up AXIS dengan memilih nominal berdasarkan kebutuhan dan anggaran. Layanan ini cocok untuk mengisi pulsa pribadi, menyiapkan saldo cadangan, maupun membantu memenuhi kebutuhan nomor milik keluarga dan teman.</p><p>VexaGame hadir sebagai platform digital bagi pengguna AXIS di Indonesia. Pastikan nomor tujuan sudah benar, tentukan nominal yang sesuai, dan kelola kebutuhan pulsa secara lebih terarah bersama VexaGame. </p><p><br/></p></div>"
+  },
+  "by-u-pulsa": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Produk by.U apa saja yang tersedia?",
+        "answerHtml": "<div><p>Tersedia pilihan pulsa dengan berbagai nominal untuk nomor by.U.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara isi pulsa by.U di Vexa Game?",
+        "answerHtml": "<div><p>Masukkan nomor HP by.U, pilih nominal atau paket, lalu bayar. Pulsa langsung masuk ke nomor tujuan.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama prosesnya?",
+        "answerHtml": "<div><p>Instan, biasanya masuk dalam hitungan detik dan bisa dilakukan 24 jam.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bisa isi untuk nomor orang lain?",
+        "answerHtml": "<div><p>Bisa. Masukkan saja nomor tujuan saat memesan.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana kalau salah memasukkan nomor?",
+        "answerHtml": "<div><p>Cek nomor dengan teliti sebelum bayar. Kalau terlanjur salah, segera hubungi CS supaya bisa dicek.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana kalau pulsa belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan nomor tujuan. Tim kami akan bantu cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau transaksi gagal karena kendala dari sistem kami, dana kembali 100%.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa isi pulsa by.U di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing</p><p>⚡ Masuk instan 24 jam</p><p>🛡️ Garansi refund kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Isi Pulsa by.U Murah dan Instan di Vexa Game</h2><div><p>Butuh pulsa by.U cepat? Di Vexa Game kamu cukup memasukkan nomor HP, pilih nominal, lalu bayar. Pulsa langsung masuk dalam hitungan detik, kapan saja selama 24 jam.</p><p>Kamu juga bisa mengisi untuk nomor keluarga atau teman. Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, atau Alfamart.</p><p>Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund. Isi pulsa by.U sekarang di Vexa Game.</p><p><br/></p></div>"
+  },
+  "pc-game-pass": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu PC Game Pass?",
+        "answerHtml": "<div><p>PC Game Pass adalah layanan langganan game dari Microsoft yang memberi akses ke ratusan judul game di PC Windows, termasuk game ikonik Bethesda, judul baru rilisan hari pertama dari Xbox Game Studios, serta katalog EA Play, semua dalam satu langganan bulanan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja keuntungan berlangganan PC Game Pass?",
+        "answerHtml": "<div><p>Kamu dapat akses ratusan game tanpa beli satuan, game first-party Microsoft di hari rilis pertama, keanggotaan EA Play gratis, diskon pembelian game dan DLC di Store, serta fitur sosial untuk lihat aktivitas teman dan chat lintas game.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa bedanya PC Game Pass dengan Xbox Game Pass Ultimate?",
+        "answerHtml": "<div><p>PC Game Pass khusus untuk bermain di PC Windows saja, sementara Ultimate mencakup akses ke konsol Xbox, PC, dan Xbox Cloud Gaming sekaligus. PC Game Pass juga tidak termasuk Xbox Cloud Gaming, jadi murni untuk instal dan main langsung di PC.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apa itu Top Up PC Game Pass di Vexa Game?",
+        "answerHtml": "<div><p>Top Up PC Game Pass di Vexa Game adalah layanan resmi dan cepat untuk aktivasi langganan PC Game Pass sesuai durasi yang kamu pilih, langsung terhubung ke akun Microsoft kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah Top Up PC Game Pass aman?",
+        "answerHtml": "<div><p>Sangat Aman. Kami tidak meminta password akun Microsoft kamu. Transaksi terenkripsi dan sudah melayani ribuan pengguna dengan aman.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana proses Top Up PC Game Pass di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih paket durasi → Masukkan akun Microsoft/Xbox kamu → Bayar → Langganan aktif otomatis di akunmu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Informasi apa yang perlu disiapkan untuk top up?",
+        "answerHtml": "<div><p>Cukup akun Microsoft atau Xbox kamu yang dipakai login di aplikasi Xbox for PC.</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Berapa lama proses aktivasi PC Game Pass?",
+        "answerHtml": "<div><p>Biasanya 1–15 menit setelah pembayaran berhasil.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Bagaimana cara mengecek PC Game Pass sudah aktif?",
+        "answerHtml": "<div><p>Buka aplikasi Xbox di PC → login dengan akun Microsoft kamu → cek status keanggotaan di menu Profil atau Store.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Apa yang terjadi jika saya sudah berlangganan lalu top up durasi baru?",
+        "answerHtml": "<div><p>Masa aktif akan otomatis terakumulasi dengan sisa masa aktif sebelumnya, jadi tidak hangus atau tertimpa.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Bagaimana jika langganan tidak aktif setelah top up?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan screenshot bukti pembayaran + akun Microsoft. Kami akan proses aktivasi ulang secepatnya.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Apakah ada garansi jika top up gagal?",
+        "answerHtml": "<div><p>Ada Garansi Penuh dari Vexa Game. Jika ada kendala dari sistem kami, kami lakukan refund 100% atau aktivasi ulang.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, dan Kartu Kredit.</p><p><br/></p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Apakah aktivasi dari Vexa akan auto-renewal?",
+        "answerHtml": "<div><p>Tidak. Aktivasi dari Vexa berlaku sesuai durasi paket yang dibeli tanpa perpanjangan otomatis, jadi kamu bisa top up lagi kapan saja tanpa risiko tagihan tak terduga ke kartu kreditmu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Bisakah main game yang sama di banyak PC dengan satu langganan?",
+        "answerHtml": "<div><p>Bisa, selama kamu login menggunakan akun Microsoft yang sama, kamu bisa main dari PC mana pun tanpa batasan perangkat tertentu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apakah game di PC Game Pass bisa hilang dari katalog?",
+        "answerHtml": "<div><p>Bisa. Beberapa judul rotasi keluar dari katalog seiring waktu, biasanya ada notifikasi dan diskon khusus member untuk membeli game tersebut secara permanen sebelum masa aksesnya berakhir.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Apakah semua game Xbox first-party langsung masuk PC Game Pass di hari rilis?",
+        "answerHtml": "<div><p>Sebagian besar iya, meski kebijakan bisa berubah tergantung judul. Beberapa franchise besar seperti Call of Duty kini butuh waktu tambahan sebelum masuk katalog, jadi selalu cek detail rilis tiap game.</p><p><br/></p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Kenapa harus Top Up PC Game Pass di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga lebih murah dibanding langganan resmi</p><p>🎮 Proses cepat &amp; instan</p><p>🔒 Aman tanpa perlu password akun</p><p>📞 CS Responsif 24/7</p><p>💰 Banyak pilihan durasi paket</p><p>💳 Semua metode pembayaran lokal tersedia </p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up PC Game Pass Murah di VexaGame</h2><div><p>PC Game Pass memberi ruang bagi pemain PC untuk mencoba berbagai genre tanpa harus membeli setiap judul secara terpisah. Kamu dapat menyusun daftar permainan sesuai minat, mulai dari RPG, strategi, simulasi, balapan, olahraga, hingga game multiplayer untuk dimainkan bersama teman.</p><p>Melalui VexaGame, kamu dapat memenuhi kebutuhan Top Up PC Game Pass sesuai rencana bermain dan durasi akses yang dibutuhkan. Langganan ini cocok untuk pemain yang ingin menjelajahi katalog baru, menyelesaikan beberapa game dalam satu periode, atau mencoba judul tertentu sebelum memutuskan membeli versi permanennya.</p><p>VexaGame hadir sebagai partner hiburan digital bagi pengguna PC di Indonesia. Siapkan ruang penyimpanan, pilih game dari katalog yang tersedia, atur waktu bermain, dan nikmati lebih banyak pilihan permainan melalui PC Game Pass bersama VexaGame. </p><p><br/></p></div>"
+  },
+  "pubg-mobile-voucher": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu PUBG Mobile?",
+        "answerHtml": "<div><p>PUBG Mobile adalah game battle royale populer. Hingga 100 pemain mendarat di satu peta dan bertarung sampai tersisa satu tim terakhir.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara membeli voucher UC PUBG Mobile di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, pilih metode pembayaran, lalu bayar. Kode langsung muncul otomatis setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama kode dikirim?",
+        "answerHtml": "<div><p>Biasanya dalam hitungan detik setelah pembayaran berhasil dikonfirmasi.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bagaimana cara memakai kodenya?",
+        "answerHtml": "<div><p>Masukkan kode di halaman atau menu redeem resmi PUBG Mobile. Ikuti petunjuk redeem yang tertera di halaman produk.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah kode yang dijual resmi?",
+        "answerHtml": "<div><p>Ya. Semua kode yang dijual di Vexa Game resmi dan dijamin valid.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bisa dibeli untuk hadiah?",
+        "answerHtml": "<div><p>Bisa. Kamu tinggal memberikan kodenya ke orang yang ingin kamu beri hadiah.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bagaimana kalau kode tidak bisa dipakai?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan screenshot kendalanya. Tim kami akan cek dan bantu ganti atau refund kalau memang ada masalah dari kode.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa beli voucher UC PUBG Mobile di Vexa Game?",
+        "answerHtml": "<div><p>✅ Kode resmi dan dijamin valid</p><p>⚡ Kode dikirim otomatis dalam hitungan detik</p><p>💰 Harga bersaing</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Voucher UC PUBG Mobile Murah dan Resmi di Vexa Game</h2><div><p>PUBG Mobile adalah game battle royale populer. Hingga 100 pemain mendarat di satu peta dan bertarung sampai tersisa satu tim terakhir.</p><p>Di Vexa Game, kamu bisa membeli voucher UC PUBG Mobile dengan harga bersaing. Prosesnya simpel: pilih nominal, bayar, dan kode langsung muncul otomatis dalam hitungan detik. Semua kode resmi dan dijamin valid.</p><p>Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, Alfamart, atau Indomaret. Kalau ada kendala saat redeem, CS kami siap bantu 24/7.</p><p>Beli Voucher UC PUBG Mobile sekarang di Vexa Game, cocok untuk dipakai sendiri maupun dijadikan hadiah.</p><p><br/></p></div>"
+  },
+  "unipin": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu UniPin?",
+        "answerHtml": "<div><p>UniPin adalah platform voucher dan saldo game yang bisa dipakai untuk top up berbagai game di dalam ekosistem UniPin.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara membeli voucher UniPin di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, pilih metode pembayaran, lalu bayar. Kode langsung muncul otomatis setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama kode dikirim?",
+        "answerHtml": "<div><p>Biasanya dalam hitungan detik setelah pembayaran berhasil dikonfirmasi.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bagaimana cara memakai kodenya?",
+        "answerHtml": "<div><p>Masukkan kode di halaman atau menu redeem resmi UniPin. Ikuti petunjuk redeem yang tertera di halaman produk.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah kode yang dijual resmi?",
+        "answerHtml": "<div><p>Ya. Semua kode yang dijual di Vexa Game resmi dan dijamin valid.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bisa dibeli untuk hadiah?",
+        "answerHtml": "<div><p>Bisa. Kamu tinggal memberikan kodenya ke orang yang ingin kamu beri hadiah.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bagaimana kalau kode tidak bisa dipakai?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan screenshot kendalanya. Tim kami akan cek dan bantu ganti atau refund kalau memang ada masalah dari kode.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa beli voucher UniPin di Vexa Game?",
+        "answerHtml": "<div><p>✅ Kode resmi dan dijamin valid</p><p>⚡ Kode dikirim otomatis dalam hitungan detik</p><p>💰 Harga bersaing</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Voucher UniPin Murah dan Resmi di Vexa Game</h2><div><p>UniPin adalah platform voucher dan saldo game yang bisa dipakai untuk top up berbagai game di dalam ekosistem UniPin.</p><p>Di Vexa Game, kamu bisa membeli voucher UniPin dengan harga bersaing. Prosesnya simpel: pilih nominal, bayar, dan kode langsung muncul otomatis dalam hitungan detik. Semua kode resmi dan dijamin valid.</p><p>Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, Alfamart, atau Indomaret. Kalau ada kendala saat redeem, CS kami siap bantu 24/7.</p><p><br/></p></div>"
+  },
+  "pubg-mobile-global": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu VexaGame?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">VexaGame adalah platform top-up game terjangkau, cepat, dan aman, yang telah dipercaya lebih dari 1.000 gamer di Indonesia sejak 2019</span></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja layanan yang disediakan?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Menawarkan layanan top-up game, pembelian akun, dan informasi seputar game populer seperti Free Fire, Genshin Impact, Mobile Legends, PUBG Mobile, serta komunitas gamers aktif</span></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apakah transaksi di VexaGame aman dan legal?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Semua produk di VexaGame dijamin legal dan bebas risiko banned atau peretasan</span></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Berapa lama proses top-up biasanya?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Proses transaksi berlangsung secara otomatis dalam hitungan menit dan tersedia 24 jam nonstop</span></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Bagaimana cara melakukan top-up?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ikuti petunjuk yang tersedia di halaman “Topup”. Prosesnya mudah dan otomatis</span></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Metode pembayaran apa saja yang diterima?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Mendukung ShopeePay, OVO, DANA, berbagai bank (BNI, Permata, BCA, BRI, Mandiri), QRIS, dan Alfamart </span></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Adakah komunitas gamer yang bisa saya ikuti?",
+        "answerHtml": "<div><p><span class=\"translatable-message\">Ya. Terdapat komunitas aktif untuk mabar, diskusi, giveaway, turnamen, dan pengalaman menarik lainnya</span></p></div>"
+      }
+    ]
+  },
+  "poppo-live-coins": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Poppo Live Coins?",
+        "answerHtml": "<div><p>Poppo Live adalah aplikasi live streaming dan video chat untuk bersosialisasi dan mendukung host favorit.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja yang bisa dibeli saat top up Poppo Live Coins?",
+        "answerHtml": "<div><p>Kamu bisa membeli mata uang premium dan paket item Poppo Live Coins dengan berbagai pilihan nominal sesuai yang tersedia di halaman produk.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Bagaimana cara top up Poppo Live Coins di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, masukkan User ID, pilih metode pembayaran, lalu bayar. Pesanan langsung masuk ke akunmu.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Di mana saya bisa melihat User ID?",
+        "answerHtml": "<div><p>Biasanya ada di menu profil di dalam aplikasi. Salin dengan teliti supaya top up tidak salah kirim.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Berapa lama proses top up Poppo Live Coins?",
+        "answerHtml": "<div><p>Instan. Biasanya kurang dari 3 menit, bahkan sering di bawah 1 menit setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Apakah top up Poppo Live Coins di Vexa Game aman?",
+        "answerHtml": "<div><p>Aman. Kamu cukup memasukkan User ID, tanpa perlu memberikan password atau data login.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bisa top up untuk akun teman?",
+        "answerHtml": "<div><p>Bisa. Masukkan User ID milik temanmu saat memesan.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Bagaimana kalau item premium belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan User ID. Tim kami akan cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau top up gagal karena kendala dari sistem kami, dana kembali 100% atau pesanan diproses ulang.</p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Apakah ada minimal top up?",
+        "answerHtml": "<div><p>Tidak ada minimal khusus. Pilihan nominalnya mulai dari kecil sampai besar, jadi bisa disesuaikan dengan kebutuhan.</p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Kenapa top up Poppo Live Coins di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing dan transparan</p><p>⚡ Proses instan, biasanya di bawah 3 menit</p><p>🔒 Cukup User ID, tanpa password</p><p>🛡️ Garansi refund 100% kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up Poppo Live Coins Murah dan Instan di Vexa Game</h2><div><p>Poppo Live adalah aplikasi live streaming dan video chat untuk bersosialisasi dan mendukung host favorit.</p><p>Mau top up tanpa ribet? Di Vexa Game kamu cukup memasukkan User ID, pilih nominal, lalu bayar. Pesanan langsung masuk ke akun, biasanya kurang dari 3 menit. Kamu tidak perlu memberikan password, jadi akun tetap aman.</p><p>Pembayarannya juga fleksibel, mulai dari QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, sampai Alfamart dan Indomaret. Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund.</p><p>Top up Poppo Live Coins sekarang di Vexa Game dan nikmati aplikasi favoritmu tanpa batas.</p><p><br/></p></div>"
+  },
+  "wetv-vip": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu WeTV VIP?",
+        "answerHtml": "<div><p>WeTV adalah platform streaming drama dan film Asia dari Tencent. Langganan VIP membuka episode lebih cepat dan bebas iklan.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara membeli voucher WeTV VIP di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, pilih metode pembayaran, lalu bayar. Kode langsung muncul otomatis setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama kode dikirim?",
+        "answerHtml": "<div><p>Biasanya dalam hitungan detik setelah pembayaran berhasil dikonfirmasi.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bagaimana cara memakai kodenya?",
+        "answerHtml": "<div><p>Masukkan kode di halaman atau menu redeem resmi WeTV VIP. Ikuti petunjuk redeem yang tertera di halaman produk.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah kode yang dijual resmi?",
+        "answerHtml": "<div><p>Ya. Semua kode yang dijual di Vexa Game resmi dan dijamin valid.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bisa dibeli untuk hadiah?",
+        "answerHtml": "<div><p>Bisa. Kamu tinggal memberikan kodenya ke orang yang ingin kamu beri hadiah.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bagaimana kalau kode tidak bisa dipakai?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan screenshot kendalanya. Tim kami akan cek dan bantu ganti atau refund kalau memang ada masalah dari kode.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa beli voucher WeTV VIP di Vexa Game?",
+        "answerHtml": "<div><p>✅ Kode resmi dan dijamin valid</p><p>⚡ Kode dikirim otomatis dalam hitungan detik</p><p>💰 Harga bersaing</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Voucher WeTV VIP Murah dan Resmi di Vexa Game</h2><div><p>WeTV adalah platform streaming drama dan film Asia dari Tencent. Langganan VIP membuka episode lebih cepat dan bebas iklan.</p><p>Di Vexa Game, kamu bisa membeli voucher WeTV VIP dengan harga bersaing. Prosesnya simpel: pilih nominal, bayar, dan kode langsung muncul otomatis dalam hitungan detik. Semua kode resmi dan dijamin valid.</p><p>Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, Alfamart, atau Indomaret. Kalau ada kendala saat redeem, CS kami siap bantu 24/7.</p><p>Beli Voucher WeTV VIP sekarang di Vexa Game, cocok untuk dipakai sendiri maupun dijadikan hadiah.</p><p><br/></p></div>"
+  },
+  "wetv": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu WeTV?",
+        "answerHtml": "<div><p>WeTV adalah platform streaming drama dan film Asia dari Tencent. Langganan VIP membuka episode lebih cepat dan bebas iklan.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Bagaimana cara membeli voucher WeTV di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, pilih metode pembayaran, lalu bayar. Kode langsung muncul otomatis setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Berapa lama kode dikirim?",
+        "answerHtml": "<div><p>Biasanya dalam hitungan detik setelah pembayaran berhasil dikonfirmasi.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Bagaimana cara memakai kodenya?",
+        "answerHtml": "<div><p>Masukkan kode di halaman atau menu redeem resmi WeTV. Ikuti petunjuk redeem yang tertera di halaman produk.</p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah kode yang dijual resmi?",
+        "answerHtml": "<div><p>Ya. Semua kode yang dijual di Vexa Game resmi dan dijamin valid.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bisa dibeli untuk hadiah?",
+        "answerHtml": "<div><p>Bisa. Kamu tinggal memberikan kodenya ke orang yang ingin kamu beri hadiah.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bagaimana kalau kode tidak bisa dipakai?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan screenshot kendalanya. Tim kami akan cek dan bantu ganti atau refund kalau memang ada masalah dari kode.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Kenapa beli voucher WeTV di Vexa Game?",
+        "answerHtml": "<div><p>✅ Kode resmi dan dijamin valid</p><p>⚡ Kode dikirim otomatis dalam hitungan detik</p><p>💰 Harga bersaing</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli Voucher WeTV Murah dan Resmi di Vexa Game</h2><div><p>WeTV adalah platform streaming drama dan film Asia dari Tencent. Langganan VIP membuka episode lebih cepat dan bebas iklan.</p><p>Di Vexa Game, kamu bisa membeli voucher WeTV dengan harga bersaing. Prosesnya simpel: pilih nominal, bayar, dan kode langsung muncul otomatis dalam hitungan detik. Semua kode resmi dan dijamin valid.</p><p>Pembayarannya fleksibel lewat QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, Alfamart, atau Indomaret. Kalau ada kendala saat redeem, CS kami siap bantu 24/7.</p><p>Beli Voucher WeTV sekarang di Vexa Game, cocok untuk dipakai sendiri maupun dijadikan hadiah.</p><p><br/></p></div>"
+  },
+  "resident-evil-requiem-cd-keys": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Resident Evil Requiem?",
+        "answerHtml": "<div><p>Resident Evil Requiem adalah game survival horror terbaru dari Capcom, kembali membawa cerita ke Raccoon City. Kamu bermain sebagai Grace Ashcroft, analis FBI dengan gaya horor penuh ketegangan dan sumber daya terbatas, serta Leon S. Kennedy dengan gaya aksi cepat khas Resident Evil 4. Game ini bisa dimainkan dengan sudut pandang first-person maupun third-person sesuai preferensi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Di platform apa saja Resident Evil Requiem bisa dimainkan?",
+        "answerHtml": "<div><p>Resident Evil Requiem tersedia untuk PC (Steam), PlayStation 5, Xbox Series X/S, dan Nintendo Switch 2.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Apa itu CD Key Resident Evil Requiem?",
+        "answerHtml": "<div><p>CD Key adalah kode aktivasi digital resmi yang dipakai untuk mengunduh dan memainkan Resident Evil Requiem lewat platform seperti Steam, tanpa perlu membeli kopi fisik.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apa itu Top Up CD Keys Resident Evil Requiem di Vexa Game?",
+        "answerHtml": "<div><p>Top Up CD Keys Resident Evil Requiem di Vexa Game adalah layanan resmi untuk membeli kode aktivasi game dengan harga kompetitif. Setelah pembayaran selesai, kode key akan dikirim langsung ke akun atau email kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apakah CD Key yang dijual di Vexa Game asli dan legal?",
+        "answerHtml": "<div><p>Ya, seluruh CD Key yang dijual adalah kode aktivasi resmi dan legal, bukan hasil crack atau bajakan, sehingga aman diaktivasi di platform resmi seperti Steam.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Bagaimana proses pembelian CD Key di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih platform dan edisi yang diinginkan → Lakukan pembayaran → Kode CD Key dikirim ke email/akun kamu → Redeem kode di platform terkait (misalnya Steam).</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Informasi apa yang perlu disiapkan untuk membeli CD Key?",
+        "answerHtml": "<div><p>Cukup alamat email aktif untuk menerima kode key, serta pastikan kamu sudah punya akun di platform tujuan (seperti akun Steam) untuk melakukan redeem.</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Berapa lama proses pengiriman CD Key setelah pembayaran?",
+        "answerHtml": "<div><p>Cepat, biasanya kode key dikirim dalam 1–15 menit setelah pembayaran berhasil dikonfirmasi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Bagaimana cara redeem CD Key Resident Evil Requiem di Steam?",
+        "answerHtml": "<div><p>Buka Steam → klik menu Games → pilih \"Activate a Product on Steam\" → masukkan kode CD Key yang kamu terima → ikuti instruksi hingga game masuk ke library akunmu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana jika CD Key tidak bisa di-redeem atau bermasalah?",
+        "answerHtml": "<div><p>Segera hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan menyertakan bukti pembayaran dan kode key. Kami akan bantu proses klaim garansi atau penggantian kode.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Apakah ada garansi untuk CD Key yang dibeli?",
+        "answerHtml": "<div><p>Ada Garansi Penuh. Jika kode key tidak valid atau sudah terpakai bukan karena kesalahan pembeli, kami proses penggantian kode baru atau refund.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>Lengkap: GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, Kartu Kredit.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Apakah CD Key ini region-locked?",
+        "answerHtml": "<div><p>Tergantung jenis key yang dibeli. Selalu cek keterangan region pada listing produk sebelum membeli, agar key bisa diaktivasi sesuai wilayah akun platform kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Apakah Resident Evil Requiem tersedia dalam beberapa edisi?",
+        "answerHtml": "<div><p>Ya, ada Standard Edition dan Deluxe Edition yang berisi game utama plus Deluxe Kit seperti kostum tambahan, skin senjata, filter layar tematik, dan item bonus lainnya.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Apakah bisa refund jika sudah redeem CD Key?",
+        "answerHtml": "<div><p>Refund hanya berlaku untuk kode yang terbukti tidak valid atau bermasalah dari sistem, bukan untuk pembatalan sepihak setelah kode berhasil diaktivasi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apakah ada minimal pembelian di Vexa Game?",
+        "answerHtml": "<div><p>Tidak ada minimal pembelian khusus, kamu bisa langsung beli sesuai edisi dan platform yang diinginkan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Apa yang membuat gameplay Resident Evil Requiem unik?",
+        "answerHtml": "<div><p>Kamu bisa bebas berpindah sudut pandang first-person dan third-person, dengan dua gaya berbeda: Grace yang lebih fokus stealth dan pemecahan puzzle karena minim kemampuan tempur, serta Leon yang punya gaya aksi cepat dengan parry taktis dan combat move andalan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Kenapa harus beli CD Key Resident Evil Requiem di Vexa Game?",
+        "answerHtml": "<div><p>✅ Terpercaya — CD Key 100% asli dan legal</p><p>🎮 Harga Kompetitif Dibanding Toko Resmi</p><p>🔒 Aman, Bukan Hasil Crack atau Bajakan</p><p>⚡ Pengiriman Kode Cepat &amp; Instan</p><p>📞 CS Responsif 24/7</p><p>💳 Semua Metode Pembayaran Tersedia </p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli CD Key Resident Evil Requiem Murah di VexaGame</h2><div><p>Resident Evil Requiem menghadirkan pengalaman survival horror yang menuntut pengelolaan sumber daya, ketelitian saat menjelajahi area, serta keputusan cepat ketika menghadapi ancaman. Perpaduan eksplorasi, puzzle, dan pertempuran memberi ruang bagi pemain untuk menyesuaikan pendekatan sesuai situasi yang muncul sepanjang permainan.</p><p>Melalui VexaGame, kamu dapat membeli CD Key Resident Evil Requiem untuk menambahkan game ini ke koleksi digital sesuai platform dan edisi pilihan. Produk ini cocok bagi penggemar horor, cerita penuh misteri, serta gameplay yang memadukan ketegangan dan aksi dalam satu perjalanan.</p><p>VexaGame hadir sebagai partner gaming bagi pemain Indonesia yang ingin melengkapi koleksi game digital. Siapkan perangkatmu, periksa kesesuaian platform, dan hadapi kembali teror Raccoon City bersama Resident Evil Requiem dan VexaGame. </p><p><br/></p></div>"
+  },
+  "pragmata-cd-key": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu Pragmata?",
+        "answerHtml": "<div><p>Pragmata adalah game action-adventure sci-fi orisinal dari Capcom, IP baru pertama mereka dalam delapan tahun. Kamu mengendalikan Hugh Williams, seorang astronot, dan Diana, android muda pendampingnya, saat mereka berjuang kabur dari stasiun riset di Bulan yang dikuasai AI jahat bernama IDUS.</p><p><br/></p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa yang membuat gameplay Pragmata unik?",
+        "answerHtml": "<div><p>Kamu mengendalikan Hugh dan Diana secara bersamaan dalam satu waktu. Hugh menangani gerakan, aiming, dan tembak-menembak, sementara Diana melakukan hacking real-time lewat sistem grid untuk melucuti armor musuh robot, semua terjadi bersamaan sambil peluru berterbangan.</p><p><br/></p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Di platform apa saja Pragmata bisa dimainkan?",
+        "answerHtml": "<div><p>Pragmata tersedia untuk PC (Steam), PlayStation 5, Xbox Series X/S, dan Nintendo Switch 2.</p><p><br/></p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Apa itu CD Key Pragmata?",
+        "answerHtml": "<div><p>CD Key adalah kode aktivasi digital resmi yang dipakai untuk mengunduh dan memainkan Pragmata lewat platform seperti Steam, tanpa perlu membeli kopi fisik.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Apa itu Top Up CD Keys Pragmata di Vexa Game?",
+        "answerHtml": "<div><p>Top Up CD Keys Pragmata di Vexa Game adalah layanan resmi untuk membeli kode aktivasi game dengan harga kompetitif. Setelah pembayaran selesai, kode key akan dikirim langsung ke akun atau email kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Apakah CD Key yang dijual di Vexa Game asli dan legal?",
+        "answerHtml": "<div><p>Ya, seluruh CD Key yang dijual adalah kode aktivasi resmi dan legal, bukan hasil crack atau bajakan, sehingga aman diaktivasi di platform resmi seperti Steam.</p><p><br/></p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bagaimana proses pembelian CD Key di Vexa (langkah singkat)?",
+        "answerHtml": "<div><p>Pilih platform dan edisi yang diinginkan → Lakukan pembayaran → Kode CD Key dikirim ke email/akun kamu → Redeem kode di platform terkait (misalnya Steam).</p><p><br/></p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Informasi apa yang perlu disiapkan untuk membeli CD Key?",
+        "answerHtml": "<div><p>Cukup alamat email aktif untuk menerima kode key, serta pastikan kamu sudah punya akun di platform tujuan (seperti akun Steam) untuk melakukan redeem.</p><p><br/></p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Berapa lama proses pengiriman CD Key setelah pembayaran?",
+        "answerHtml": "<div><p>Cepat, biasanya kode key dikirim dalam 1–15 menit setelah pembayaran berhasil dikonfirmasi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Bagaimana cara redeem CD Key Pragmata di Steam?",
+        "answerHtml": "<div><p>Buka Steam → klik menu Games → pilih \"Activate a Product on Steam\" → masukkan kode CD Key yang kamu terima → ikuti instruksi hingga game masuk ke library akunmu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Bagaimana jika CD Key tidak bisa di-redeem atau bermasalah?",
+        "answerHtml": "<div><p>Segera hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan menyertakan bukti pembayaran dan kode key. Kami akan bantu proses klaim garansi atau penggantian kode.</p><p><br/></p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Apakah ada garansi untuk CD Key yang dibeli?",
+        "answerHtml": "<div><p>Ada Garansi Penuh. Jika kode key tidak valid atau sudah terpakai bukan karena kesalahan pembeli, kami proses penggantian kode baru atau refund.</p><p><br/></p></div>"
+      },
+      {
+        "id": 13,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>Lengkap: GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, Pulsa, Kartu Kredit.</p><p><br/></p></div>"
+      },
+      {
+        "id": 14,
+        "question": "Apakah CD Key ini region-locked?",
+        "answerHtml": "<div><p>Tergantung jenis key yang dibeli. Selalu cek keterangan region pada listing produk sebelum membeli, agar key bisa diaktivasi sesuai wilayah akun platform kamu.</p><p><br/></p></div>"
+      },
+      {
+        "id": 15,
+        "question": "Apakah Pragmata tersedia dalam beberapa edisi?",
+        "answerHtml": "<div><p>Ya, ada Standard Edition dan Deluxe Edition yang berisi game utama plus Shelter Variety Pack, seperti kostum tambahan untuk Hugh dan Diana, skin senjata custom, serta koleksi artwork digital eksklusif.</p><p><br/></p></div>"
+      },
+      {
+        "id": 16,
+        "question": "Apakah bisa refund jika sudah redeem CD Key?",
+        "answerHtml": "<div><p>Refund hanya berlaku untuk kode yang terbukti tidak valid atau bermasalah dari sistem, bukan untuk pembatalan sepihak setelah kode berhasil diaktivasi.</p><p><br/></p></div>"
+      },
+      {
+        "id": 17,
+        "question": "Apakah Pragmata game single-player?",
+        "answerHtml": "<div><p>Ya, Pragmata murni single-player, dengan kamu mengendalikan dua karakter (Hugh dan Diana) secara bersamaan sepanjang permainan, tanpa mode multiplayer.</p><p><br/></p></div>"
+      },
+      {
+        "id": 18,
+        "question": "Kenapa harus beli CD Key Pragmata di Vexa Game?",
+        "answerHtml": "<div><p>✅ Terpercaya — CD Key 100% asli dan legal</p><p>🌕 Harga Kompetitif Dibanding Toko Resmi</p><p>🔒 Aman, Bukan Hasil Crack atau Bajakan</p><p>⚡ Pengiriman Kode Cepat &amp; Instan</p><p>📞 CS Responsif 24/7</p><p>💳 Semua Metode Pembayaran Tersedia </p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Beli CD Key Pragmata Murah di VexaGame</h2><div><p>Pragmata menghadirkan petualangan fiksi ilmiah dengan perpaduan eksplorasi, pemecahan masalah, dan pertempuran taktis. Setiap area menuntut pemain memperhatikan kondisi sekitar, mengatur serangan, serta membangun koordinasi antara Hugh dan Diana saat menghadapi ancaman di fasilitas Bulan.</p><p>Melalui VexaGame, kamu dapat membeli CD Key Pragmata untuk menambahkan game ini ke koleksi digital dan menikmati cerita sesuai edisi pilihan. Produk ini cocok bagi pemain yang menyukai pengalaman single-player dengan tema luar angkasa, teknologi futuristis, serta tantangan yang menggabungkan aksi dan strategi.</p><p>VexaGame hadir sebagai partner gaming bagi pemain Indonesia yang ingin melengkapi koleksi game PC dan konsol. Persiapkan perlengkapanmu, pahami kemampuan kedua karakter, dan hadapi misteri di stasiun riset Bulan bersama Pragmata dan VexaGame. </p><p><br/></p></div>"
+  },
+  "state-of-survival-zombie-war": {
+    "faqs": [
+      {
+        "id": 1,
+        "question": "Apa itu State of Survival: Zombie War?",
+        "answerHtml": "<div><p>State of Survival adalah game strategi bertahan hidup dari FunPlus. Kamu membangun pemukiman, merekrut hero, dan melawan zombie bersama aliansi.</p></div>"
+      },
+      {
+        "id": 2,
+        "question": "Apa saja yang bisa dibeli saat top up State of Survival: Zombie War?",
+        "answerHtml": "<div><p>Kamu bisa membeli mata uang premium dan paket item State of Survival: Zombie War dengan berbagai pilihan nominal sesuai yang tersedia di halaman produk.</p></div>"
+      },
+      {
+        "id": 3,
+        "question": "Bagaimana cara top up State of Survival: Zombie War di Vexa Game?",
+        "answerHtml": "<div><p>Pilih nominal, masukkan Player ID, pilih metode pembayaran, lalu bayar. Pesanan langsung masuk ke akunmu.</p></div>"
+      },
+      {
+        "id": 4,
+        "question": "Di mana saya bisa melihat Player ID?",
+        "answerHtml": "<div><p>Biasanya ada di menu profil di dalam game. Salin dengan teliti supaya top up tidak salah kirim.</p><p><br/></p></div>"
+      },
+      {
+        "id": 5,
+        "question": "Berapa lama proses top up State of Survival: Zombie War?",
+        "answerHtml": "<div><p>Instan. Biasanya kurang dari 3 menit, bahkan sering di bawah 1 menit setelah pembayaran berhasil.</p></div>"
+      },
+      {
+        "id": 6,
+        "question": "Apakah top up State of Survival: Zombie War di Vexa Game aman?",
+        "answerHtml": "<div><p>Aman. Kamu cukup memasukkan Player ID, tanpa perlu memberikan password atau data login.</p></div>"
+      },
+      {
+        "id": 7,
+        "question": "Bisa top up untuk akun teman?",
+        "answerHtml": "<div><p>Bisa. Masukkan Player ID milik temanmu saat memesan.</p></div>"
+      },
+      {
+        "id": 8,
+        "question": "Bagaimana kalau item premium belum masuk?",
+        "answerHtml": "<div><p>Hubungi CS Vexa Game di WhatsApp 0812-5220-9707 dengan bukti pembayaran dan Player ID. Tim kami akan cek, lalu proses ulang atau refund.</p></div>"
+      },
+      {
+        "id": 9,
+        "question": "Apakah ada garansi?",
+        "answerHtml": "<div><p>Ada. Kalau top up gagal karena kendala dari sistem kami, dana kembali 100% atau pesanan diproses ulang.</p></div>"
+      },
+      {
+        "id": 10,
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answerHtml": "<div><p>GoPay, DANA, OVO, ShopeePay, LinkAja, QRIS, Virtual Account semua bank, Alfamart, Indomaret, pulsa, dan kartu kredit.</p><p> </p><p><br/></p></div>"
+      },
+      {
+        "id": 11,
+        "question": "Apakah ada minimal top up?",
+        "answerHtml": "<div><p>Tidak ada minimal khusus. Pilihan nominalnya mulai dari kecil sampai besar, jadi bisa disesuaikan dengan kebutuhan.</p></div>"
+      },
+      {
+        "id": 12,
+        "question": "Kenapa top up State of Survival: Zombie War di Vexa Game?",
+        "answerHtml": "<div><p>✅ Harga bersaing dan transparan</p><p>⚡ Proses instan, biasanya di bawah 3 menit</p><p>🔒 Cukup Player ID, tanpa password</p><p>🛡️ Garansi refund 100% kalau gagal</p><p>📞 CS siap bantu 24/7</p><p>💳 Metode pembayaran lengkap</p><p><br/></p></div>"
+      }
+    ],
+    "footerHtml": "<h2 class=\"text-xl lg:text-2xl font-bold mb-4 text-center\">Top Up State of Survival: Zombie War Murah dan Instan di Vexa Game</h2><div><p>State of Survival adalah game strategi bertahan hidup dari FunPlus. Kamu membangun pemukiman, merekrut hero, dan melawan zombie bersama aliansi.</p><p>Mau top up tanpa ribet? Di Vexa Game kamu cukup memasukkan Player ID, pilih nominal, lalu bayar. Pesanan langsung masuk ke akun, biasanya kurang dari 3 menit. Kamu tidak perlu memberikan password, jadi akun tetap aman.</p><p>Pembayarannya juga fleksibel, mulai dari QRIS, DANA, GoPay, OVO, ShopeePay, transfer bank, sampai Alfamart dan Indomaret. Kalau ada kendala, CS kami siap bantu 24/7 dan setiap transaksi dilindungi garansi refund.</p><p>Top up State of Survival: Zombie War sekarang di Vexa Game dan nikmati game favoritmu tanpa batas.</p><p><br/></p></div>"
+  }
+}

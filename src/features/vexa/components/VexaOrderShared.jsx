@@ -38,6 +38,7 @@ export function GoldStarSvg({ className = 'w-4 h-4' }) {
 }
 export function VexaGlassCard({ children, className = '', active = false, blur = true, border = true, shadow = true, style, ...rest }) {
     return (<div {...rest} className={`rounded-lg ${border ? 'border-2 border-primary' : ''} ${className}`} style={{
+            borderColor: border ? 'var(--primary)' : undefined,
             backgroundImage: active
                 ? 'var(--vexa-effect-6)'
                 : 'var(--vexa-effect-7)',
@@ -132,7 +133,7 @@ export function ProductDescriptionSection({ description }) {
         const el = contentRef.current;
         if (!el)
             return;
-        const check = () => setCanExpand(el.offsetHeight > 500);
+        const check = () => setCanExpand(el.scrollHeight > 426);
         check();
         const ro = new ResizeObserver(check);
         ro.observe(el);
@@ -282,7 +283,7 @@ export function PaymentMethodAccordion({ paymentMethods, selectedPayment, paymen
                     if (!isOpen)
                         setOpenMap((prev) => ({ ...prev, [cat]: true }));
                 }}>
-            <div className="flex items-center justify-between" role="button" onClick={(e) => {
+            <VexaControl type="button" aria-expanded={isOpen} className="w-full flex items-center justify-between text-left cursor-pointer" onClick={(e) => {
                     e.stopPropagation();
                     setOpenMap((prev) => ({ ...prev, [cat]: !(prev[cat] ?? cat === firstCat) }));
                 }}>
@@ -290,7 +291,7 @@ export function PaymentMethodAccordion({ paymentMethods, selectedPayment, paymen
               <div aria-label="Toggle section">
                 <AccordionChevron open={isOpen}/>
               </div>
-            </div>
+            </VexaControl>
 
             <div className={`duration-200 ease-in-out grid transition-[grid-template-rows] ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
               <div className={`overflow-hidden transition-[margin] duration-200 grid gap-y-7 ${isOpen ? 'mt-5' : ''}`}>
@@ -299,16 +300,16 @@ export function PaymentMethodAccordion({ paymentMethods, selectedPayment, paymen
                     const fee = calculateAdminFee(paymentAmount, pm);
                     const total = paymentAmount + fee;
                     const belowMin = paymentAmount > 0 && pm.min_trx > 0 && paymentAmount < pm.min_trx;
-                    return (<div key={pm.id} role="button" tabIndex={0} onClick={(e) => {
+                    return (<VexaControl key={pm.id} type="button" aria-pressed={active} aria-label={pm.account_name} onClick={(e) => {
                             e.stopPropagation();
                             onSelectPayment(pm);
-                        }} className={`flex sm:items-center rounded-md gap-3 transition-opacity focus:outline-none cursor-pointer ${belowMin ? 'opacity-65' : ''}`}>
+                        }} className={`w-full text-left flex sm:items-center rounded-md gap-3 transition-opacity focus:outline-none cursor-pointer ${belowMin ? 'opacity-65' : ''}`}>
                       <div className="flex-none pt-2 sm:p-0">
                         {active ? <RadioChecked /> : <RadioUnchecked />}
                       </div>
                       <div className="grow flex flex-col justify-between sm:flex-row gap-3">
                         <div className="flex items-center gap-3">
-                          <VexaImage src={pm.picture_url} alt={pm.account_name} fallbackLabel={pm.account_name} className="w-[90px] h-auto object-contain shrink-0"/>
+                          <VexaImage src={pm.picture_url} alt={pm.account_name} fallbackLabel={pm.account_name} className="w-[90px] h-10 object-contain shrink-0"/>
                           <div>
                             <strong className="font-extrabold text-sm text-foreground block">
                               {pm.account_name}
@@ -331,7 +332,7 @@ export function PaymentMethodAccordion({ paymentMethods, selectedPayment, paymen
                           </p>
                         </div>
                       </div>
-                    </div>);
+                    </VexaControl>);
                 })}
               </div>
             </div>

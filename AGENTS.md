@@ -33,6 +33,7 @@ use the editor.
 - Keep the imported storefront views in `src/features/vexa`, with TanStack file routes composing them; this preserves the source experience without its browser-only router.
 - Preserve source JavaScript views with `allowJs` and keep new server boundaries in TypeScript; this avoids weakening the target's strict TypeScript configuration.
 - Store catalog changes in Cloud over the bundled, filtered public baseline; reset removes overrides without erasing the source catalog.
+- Layer recovered public product descriptions and FAQs onto the bundled catalog before applying Cloud overrides; this keeps reference copy current without replacing admin edits or transaction prices.
 - Read public catalog overrides only through the fixed, read-only storefront projection; direct table reads and writes stay admin-scoped so editor identities never reach visitors.
 - Use Cloud RLS for member data and hashed high-entropy guest capabilities for guest invoices; invoice numbers alone must never expose private order details.
 - Keep the source payment and deposit simulation distinct from live payments; the archive has no live gateway or fulfillment integration.
