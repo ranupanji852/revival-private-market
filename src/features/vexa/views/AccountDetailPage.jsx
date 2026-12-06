@@ -4,7 +4,7 @@ import { ChevronRight, MessageCircle, X, AlertCircle } from 'lucide-react';
 import { getAccountBySlug, getAccountPageMeta, getAccountsByGame, } from '../data/catalog';
 import { TOPUP_DATA } from '../data/topupData';
 import { Link } from '../lib/router';
-import { ACCOUNT_PAYMENT_CODES, calculateAdminFee, formatRupiah, } from '../lib/format';
+import { calculateAdminFee, formatRupiah, VEXA_CREDITS_METHOD, } from '../lib/format';
 import { VexaImage } from '../components/VexaImage';
 import { FaqAccordion } from '../components/FaqAccordion';
 import { RibbonTitle } from '../components/RibbonTitle';
@@ -53,10 +53,10 @@ export function AccountDetailPage({ game, accountSlug, }) {
     const account = useMemo(() => getAccountBySlug(game, accountSlug), [game, accountSlug]);
     const pageMeta = useMemo(() => getAccountPageMeta(game), [game]);
     const recommendations = useMemo(() => getAccountsByGame(game).filter((a) => a.slug !== account?.slug).slice(0, 4), [game, account?.slug]);
-    const { user } = useAuth();
+    const { user, deductSaldo } = useAuth();
     const [lightboxUrl, setLightboxUrl] = useState('');
     const [showAllTags, setShowAllTags] = useState(false);
-    const paymentMethods = useMemo(() => TOPUP_DATA.paymentMethods.filter((m) => ACCOUNT_PAYMENT_CODES.includes(m.code)), []);
+    const paymentMethods = TOPUP_DATA.paymentMethods;
     const [selectedPayment, setSelectedPayment] = useState(paymentMethods[0]);
     const [voucherInput, setVoucherInput] = useState('');
     const [appliedVoucher, setAppliedVoucher] = useState(null);
@@ -150,7 +150,17 @@ export function AccountDetailPage({ game, accountSlug, }) {
     };
     const handleOrder = async (e) => {
         e.preventDefault();
-        if (selectedPayment.min_trx > 0 && subtotalAfterVoucher < selectedPayment.min_trx) {
+        if (selectedPayment.code === VEXA_CREDITS_METHOD.code) {
+            if (!user) {
+                setFormError('Silakan login terlebih dahulu untuk membayar menggunakan Vexa Credits.');
+                return;
+            }
+            if (user.current_saldo < subtotalAfterVoucher) {
+                setFormError('Saldo Vexa Credits tidak mencukupi. Silakan Deposit saldo atau pilih metode lain.');
+                return;
+            }
+        }
+        else if (selectedPayment.min_trx > 0 && subtotalAfterVoucher < selectedPayment.min_trx) {
             setFormError(`Minimal transaksi metode ${selectedPayment.account_name} adalah ${formatRupiah(selectedPayment.min_trx)}.`);
             return;
         }
@@ -225,63 +235,53 @@ export function AccountDetailPage({ game, accountSlug, }) {
             <ReviewSection withTitle rating={4.9}/>
           </VexaGlassCard>
 
-          <VexaGlassCard blur border shadow className="p-6 pb-10">
-            {pageMeta.productGuideHtml ? (<div className="text-xs sm:text-sm text-foreground/90 vexa-rich-text" dangerouslySetInnerHTML={{ __html: pageMeta.productGuideHtml }}/>) : (<>
+          {pageMeta.productGuideHtml ? (<>
+              <VexaGlassCard blur border shadow className="p-6 pb-10">
+                <div className="text-sm text-foreground vexa-rich-text" dangerouslySetInnerHTML={{ __html: pageMeta.productGuideHtml }}/>
+              </VexaGlassCard>
+              {pageMeta.accountTypesHtml && (<VexaGlassCard blur border shadow className="p-6 pb-10">
+                  <div className="text-sm text-foreground vexa-rich-text" dangerouslySetInnerHTML={{ __html: pageMeta.accountTypesHtml }}/>
+                </VexaGlassCard>)}
+            </>) : (<>
+              <VexaGlassCard blur border shadow className="p-6 pb-10">
                 <h2 className="text-lg font-extrabold text-foreground">🛡️ Beli akunnya sekarang juga!</h2>
-                <ol className="list-decimal pl-6 space-y-2 pt-4 text-sm text-foreground/90">
-                  {isML && (<>
-                      <li>
-                        <p className="font-semibold">Langsung Siap Main</p>
-                        <p className="text-sm text-foreground/80">
-                          Login via Moonton—cukup bind ke akunmu dan langsung main!
-                        </p>
-                      </li>
-                      <li>
-                        <p className="font-semibold">Skin &amp; Hero Lengkap</p>
-                        <p className="text-sm text-foreground/80">
-                          Koleksi ratusan skin spesial dan ratusan hero meta terkini.
-                        </p>
-                      </li>
-                    </>)}
+                <ol className="list-decimal pl-6 space-y-2 pt-4 text-foreground">
                   <li>
                     <p className="font-semibold">Harga Kompetitif</p>
-                    <p className="text-sm text-foreground/80">
-                      Harga terbaik dengan diskon promo setiap hari untuk akun pilihan berkualitas.
+                    <p className="text-sm">
+                      Hanya {account.total_price}
+                      {account.original_price && account.original_price !== account.total_price
+                ? ` (dari harga awal ${account.original_price})`
+                : ''}{' '}
+                      — harga terbaik untuk &quot;akun sultan.&quot;
                     </p>
                   </li>
                   <li>
                     <p className="font-semibold">Anti-Hackback Guarantee</p>
-                    <p className="text-sm text-foreground/80">
-                      Jaminan akun aman dari reclaim dengan garansi anti-hackback VexaGame.
+                    <p className="text-sm">Jaminan akun aman dari reclaim dalam 30 hari atau uang kembali.</p>
+                  </li>
+                </ol>
+              </VexaGlassCard>
+              <VexaGlassCard blur border shadow className="p-6 pb-10">
+                <h2 className="text-lg font-extrabold text-foreground">🤝 Kenapa Beli Akun di Vexa</h2>
+                <ol className="list-decimal pl-6 space-y-2 pt-4 text-foreground">
+                  <li>
+                    <p className="font-semibold">Berpengalaman Bertahun-Tahun</p>
+                    <p className="text-sm">Marketplace game terpercaya yang telah membantu ribuan gamer setiap harinya.</p>
+                  </li>
+                  <li>
+                    <p className="font-semibold">Layanan Pelanggan Responsif</p>
+                    <p className="text-sm">Chat WA CS 24/7 — negosiasi dan bantuan instan.</p>
+                  </li>
+                  <li>
+                    <p className="font-semibold">Pembayaran Fleksibel</p>
+                    <p className="text-sm">
+                      QRIS, GoPay, OVO, DANA &amp; transfer bank (BNI, BRI, Mandiri) — transparan, tanpa biaya tersembunyi.
                     </p>
                   </li>
                 </ol>
-              </>)}
-          </VexaGlassCard>
-
-          <VexaGlassCard blur border shadow className="p-6 pb-10">
-            <h2 className="text-lg font-extrabold text-foreground">🤝 Kenapa Beli Akun di Vexa</h2>
-            <ol className="list-decimal pl-6 space-y-2 pt-4 text-sm text-foreground/90">
-              <li>
-                <p className="font-semibold">Berpengalaman Bertahun-Tahun</p>
-                <p className="text-sm text-foreground/80">
-                  Marketplace game terpercaya yang telah membantu ribuan gamer setiap harinya.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">Layanan Pelanggan Responsif</p>
-                <p className="text-sm text-foreground/80">
-                  Chat WA CS 24/7 — negosiasi dan bantuan instan kapan saja.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">Pembayaran Fleksibel</p>
-                <p className="text-sm text-foreground/80">
-                  QRIS, GoPay, OVO, DANA &amp; transfer bank — transparan, tanpa biaya tersembunyi.
-                </p>
-              </li>
-            </ol>
-          </VexaGlassCard>
+              </VexaGlassCard>
+            </>)}
         </div>
 
         {/* RIGHT COLUMN: Mobile Gallery, Specs & Description (J), Order Form */}
@@ -291,7 +291,7 @@ export function AccountDetailPage({ game, accountSlug, }) {
           {/* Account Detail Header & Specs matching J in chunk_akn2.js */}
           <div className="lg:p-8">
             <div className="flex flex-col xl:flex-row items-start gap-5">
-              <h1 className="text-3xl lg:text-4xl font-extrabold text-foreground">{account.title}</h1>
+              <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground">{account.title}</h2>
               <div className="py-1.5 px-4 gap-1 flex-none rounded-full bg-foreground flex items-center">
                 {account.status.toLowerCase().includes('ready') && <StatusCheckBadgeSvg />}
                 <span className="capitalize text-sm font-semibold text-brand-hot">
@@ -384,7 +384,7 @@ export function AccountDetailPage({ game, accountSlug, }) {
               </FormRibbonSection>
 
               <FormRibbonSection title="Metode Pembayaran">
-                <PaymentMethodAccordion paymentMethods={paymentMethods} selectedPayment={selectedPayment} paymentAmount={subtotalAfterVoucher} onSelectPayment={setSelectedPayment} showVexaCredits={false}/>
+                <PaymentMethodAccordion paymentMethods={paymentMethods} selectedPayment={selectedPayment} paymentAmount={subtotalAfterVoucher} onSelectPayment={setSelectedPayment}/>
               </FormRibbonSection>
 
               <FormRibbonSection title="Masukkan Data Diri (Email dan Nomor WhatsApp)" gridClass="xl:grid-cols-2">
@@ -424,19 +424,14 @@ export function AccountDetailPage({ game, accountSlug, }) {
         </section>)}
 
       {/* FAQ Section */}
-      {pageMeta.faqs && pageMeta.faqs.length > 0 && (<section className="mt-14">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8 items-start">
-            <div>
-              <h2 className="font-bold text-2xl sm:text-4xl leading-[125%]">
-                Punya Pertanyaan? <br />
-                Kami Punya <span className="text-brand-orange">Jawabannya</span>
-              </h2>
-              <p className="mt-3 text-xs sm:text-sm text-foreground/75 max-w-md">
-                Panduan keamanan transaksi, sistem garansi anti-hackback, hingga pengiriman otomatis
-                data akun {GAME_NAMES[game]}.
-              </p>
-            </div>
-            <FaqAccordion items={pageMeta.faqs.slice(0, 8)}/>
+      {pageMeta.faqs && pageMeta.faqs.length > 0 && (<section id="faq" className="mt-12 md:mt-24">
+          <RibbonTitle title="FAQ" iconSrc="/assets/img/e736ee070e40_question.svg"/>
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-4 items-start mt-9">
+            <h3 className="font-bold text-2xl md:text-5xl leading-[130%]">
+              Punya Pertanyaan? <br /> Kami Punya <br />
+              <span className="text-brand-orange">Jawabannya</span>
+            </h3>
+            <FaqAccordion items={pageMeta.faqs}/>
           </div>
         </section>)}
 
@@ -459,6 +454,14 @@ export function AccountDetailPage({ game, accountSlug, }) {
 
       {/* Confirm Order Modal */}
       <ConfirmOrderModal open={confirmModalOpen} onClose={() => setConfirmModalOpen(false)} simulatedPaid={simulatedPaid} invoiceId={invoiceId} itemName={account.title} whatsapp={whatsapp} email={email} accountDetails={[['Kode Akun', account.code]]} itemPrice={basePrice} adminFee={adminFee} discountAmount={voucherDiscount} grandTotal={grandTotal} paymentMethodName={selectedPayment.account_name} onConfirmPaid={async () => {
+            if (selectedPayment.code === VEXA_CREDITS_METHOD.code) {
+                const deducted = await deductSaldo(grandTotal, `Akun ${GAME_NAMES[game]} · ${account.code}`);
+                if (!deducted) {
+                    setFormError('Saldo Vexa Credits tidak mencukupi.');
+                    setConfirmModalOpen(false);
+                    return;
+                }
+            }
             await updateOrderStatus(invoiceId, 'Berhasil · Terkirim Instan');
             setSimulatedPaid(true);
         }}/>
