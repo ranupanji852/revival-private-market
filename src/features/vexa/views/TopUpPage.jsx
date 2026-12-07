@@ -11,6 +11,7 @@ import { RibbonTitle } from '../components/RibbonTitle';
 import { saveOrder, updateOrderStatus } from '../lib/orders';
 import { sanitizeOrderId } from '../lib/validation';
 import { useAuth } from '../lib/auth';
+import { initialProductItem, formatProductOrderCount } from '../lib/product-detail';
 import { ConfirmOrderModal, FormRibbonSection, OrderSummaryBar, PaymentMethodAccordion, PROMO_CODES, ProductDescriptionSection, ReviewSection, VexaButton, VexaGlassCard, VoucherFormItem, } from '../components/VexaOrderShared';
 function WhiteStarSvg({ className = 'fill-foreground w-4 h-4' }) {
     return (<svg className={className} viewBox="0 0 56 54" fill="none">
@@ -52,7 +53,7 @@ function ProductHeaderBlock({ name, subTitle, pictureUrl, rating, orderCount, cl
             <div className="flex flex-col items-center">
               <PackageSvg />
               <div className="pt-3 text-center">
-                <span className="text-[10px]">{orderCount || '10 rb+ terjual'}</span>
+                <span className="text-[10px]">{formatProductOrderCount(orderCount)}</span>
               </div>
             </div>
             <div className="border-l border-foreground/30"/>
@@ -79,7 +80,7 @@ function ProductHeaderBlock({ name, subTitle, pictureUrl, rating, orderCount, cl
         <div className="flex flex-col items-center">
           <PackageSvg />
           <div className="pt-3 text-center">
-            <span className="text-[10px]">{orderCount || '10 rb+ terjual'}</span>
+            <span className="text-[10px]">{formatProductOrderCount(orderCount)}</span>
           </div>
         </div>
         <div className="border-l border-foreground/30"/>
@@ -114,22 +115,21 @@ export function TopUpPage({ slug }) {
     const [showSecrets, setShowSecrets] = useState({});
     const [helpModalOpen, setHelpModalOpen] = useState(false);
     const [activeCategoryId, setActiveCategoryId] = useState(undefined);
-    const [selectedItem, setSelectedItem] = useState(() => productData?.items?.[0] ?? null);
+    const [selectedItem, setSelectedItem] = useState(null);
     const [qty, setQty] = useState(1);
     useEffect(() => {
         if (slug.endsWith('-akun')) {
             navigate(resolveProductHref(slug));
             return;
         }
-        const params = new URLSearchParams(search);
-        const preselectId = Number(params.get('product_item_id'));
-        const preselect = preselectId && productData?.items?.find((it) => it.id === preselectId);
         setActiveCategoryId(undefined);
-        setSelectedItem(preselect || productData?.items?.[0] || null);
+        setSelectedItem(initialProductItem(productData?.items, search));
         setQty(1);
         setFormValues({});
         setShowSecrets({});
         setHelpModalOpen(false);
+        setItemDescModalOpen(false);
+        setConfirmModalOpen(false);
         setFormError('');
     }, [slug, productData, search, navigate]);
     const paymentMethods = TOPUP_DATA.paymentMethods;
@@ -416,12 +416,12 @@ export function TopUpPage({ slug }) {
                         </div>);
             })}
 
-                    <div className="col-span-full">
+                    {productData.hasGuide && <div className="col-span-full">
                       <VexaButton type="button" variant="secondary" onClick={() => setHelpModalOpen(true)}>
                         <HelpCircle className="w-4 h-4"/>
                         <span>Petunjuk</span>
                       </VexaButton>
-                    </div>
+                    </div>}
                   </FormRibbonSection>)}
 
                 {/* 3. Pilih Item */}
@@ -441,7 +441,7 @@ export function TopUpPage({ slug }) {
                         </VexaButton>))}
                     </div>)}
 
-                  {visibleItemSections.length > 0 ? (<div id="diamond-cards" role="listbox" className="flex flex-col gap-y-6">
+                  {visibleItemSections.length > 0 ? (<div id="diamond-cards" role="listbox" aria-label="Pilihan item produk" className="flex flex-col gap-y-6">
                       {visibleItemSections.map((sec) => (<div key={sec.id ?? sec.name} id={sec.id ? `item-category-${sec.id}` : undefined} className="flex flex-col gap-y-4 scroll-mt-24 px-1">
                           <div className="flex items-center gap-x-2 py-2">
                             <p className="text-lg font-bold text-foreground">{sec.name}</p>
@@ -449,11 +449,17 @@ export function TopUpPage({ slug }) {
                           <div className="grid snap-y snap-mandatory grid-cols-2 gap-x-3 gap-y-7 xl:grid-cols-3 2xl:grid-cols-4">
                             {sec.items.map((item) => {
                     const active = selectedItem?.id === item.id;
-                    return (<VexaGlassCard key={item.id} id={`product-item-${item.id}`} role="option" tabIndex={0} aria-selected={active} active={active} blur={false} border shadow={false} onClick={() => {
+                    const selectItem = () => {
                             setSelectedItem(item);
                             if (item.description)
                                 setItemDescModalOpen(true);
-                        }} className="relative snap-start snap-normal diamond-card group flex h-[205px] cursor-pointer items-center justify-center rounded-xl focus:outline-none hover:brightness-90 px-3">
+                        };
+                    return (<VexaGlassCard key={item.id} id={`product-item-${item.id}`} role="option" tabIndex={0} aria-selected={active} active={active} blur={false} border={false} shadow={false} onClick={selectItem} onKeyDown={(event) => {
+                            if (event.key === 'Enter' || event.key === ' ') {
+                                event.preventDefault();
+                                selectItem();
+                            }
+                        }} className="relative snap-start snap-normal diamond-card group flex h-[205px] cursor-pointer items-center justify-center rounded-xl focus:outline-none focus:brightness-90 hover:brightness-90 px-3">
                                   <div className="flex flex-col items-center gap-y-2">
                                     {item.icon_url && (<VexaImage src={item.icon_url} alt="Item" className="w-12 h-12 object-contain"/>)}
                                     <p className="text-center text-xs font-medium lg:text-sm text-foreground line-clamp-2">

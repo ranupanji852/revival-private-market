@@ -7,6 +7,7 @@ import akunPagesMetaRaw from './akunPagesMeta.json';
 import productDetails from './productDetails.json';
 import productDetailSupplements from './productDetailSupplements.json';
 import jokiDetails from './jokiDetails.json';
+import productPresentation from './productPresentation.json';
 import {TOPUP_DATA} from './topupData';
 import {HOME_DATA} from './homeData';
 import {sanitizeCatalogProductForFirestore,sanitizeSlug} from '../lib/validation';
@@ -14,7 +15,7 @@ export const catalogOptions={queryKey:['vexa-catalog'],queryFn:()=>getPublicCata
 let snapshot={products:[],deleted:[]};
 let notify=()=>{};
 export function useCatalogVersion(){const query=useSuspenseQuery(catalogOptions);const client=useQueryClient();snapshot=query.data;notify=()=>client.invalidateQueries({queryKey:catalogOptions.queryKey});return query.dataUpdatedAt;}
-export function getMergedCatalogMap(){const merged=Object.fromEntries(Object.entries(fullCatalogRaw).map(([slug,product])=>[slug,{...product,...productDetails[slug],...productDetailSupplements[slug],...jokiDetails[slug]}]));for(const r of snapshot.products)merged[r.slug]={...r.payload,isCustom:!fullCatalogRaw[r.slug],isEdited:!!fullCatalogRaw[r.slug]};for(const r of snapshot.deleted)delete merged[r.slug];return merged;}
+export function getMergedCatalogMap(){const merged=Object.fromEntries(Object.entries(fullCatalogRaw).map(([slug,product])=>[slug,{...product,...productDetails[slug],...productDetailSupplements[slug],...jokiDetails[slug],...productPresentation[slug]}]));for(const r of snapshot.products)merged[r.slug]={...r.payload,isCustom:!fullCatalogRaw[r.slug],isEdited:!!fullCatalogRaw[r.slug]};for(const r of snapshot.deleted)delete merged[r.slug];return merged;}
 export function getCatalogRevisionSnapshot(){return {customCount:snapshot.products.length,deletedCount:snapshot.deleted.length};}
 export async function saveCatalogProduct(product){const {data}=await supabase.auth.getSession();if(!data.session)throw new Error('Silakan masuk sebagai Admin.');const payload=sanitizeCatalogProductForFirestore(product,data.session.user.id);const {error}=await supabase.from('catalog_products').upsert({slug:payload.slug,payload,updated_by:data.session.user.id});if(error)throw new Error('Hanya Admin dapat mengubah katalog.');await supabase.from('catalog_deleted').delete().eq('slug',payload.slug);await notify();return payload;}
 export async function deleteCatalogProduct(slug){slug=sanitizeSlug(slug);const {error}=await supabase.from('catalog_products').delete().eq('slug',slug);if(error)throw error;if(fullCatalogRaw[slug]){const res=await supabase.from('catalog_deleted').insert({slug});if(res.error)throw res.error;}await notify();}
@@ -34,6 +35,8 @@ export function resolveProductHref(slug) {
         return '/beli-akun/point-blank';
     if (slug === 'pubg-mobile-akun')
         return '/beli-akun/pubg-mobile';
+    if (slug.startsWith('joki-'))
+        return `/joki/${slug}`;
     return `/topup/${slug}`;
 }
 function normalizeFaqs(rawFaqs, fallback) {

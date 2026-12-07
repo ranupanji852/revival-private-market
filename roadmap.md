@@ -1,4 +1,5 @@
 # Migration roadmap
+- [x] Continue shared product-detail alignment: recover presentation metadata from all 184 reference pages, correct initial item selection, joki variant links, sales counts, and guide visibility; all 184 detail URLs render, with eight representative pages tested interactively on desktop/mobile (not a pixel-by-pixel audit of every page).
 - [x] Align account detail pages with the reference: full payment list incl. Vexa Credits, per-game guide cards, complete FAQ with ribbon; verified ML and FF on desktop and mobile.
 - [x] Align shared product-detail presentation, complete FAQs, descriptions from 184 top-up/joki reference pages, and payment logos; verify payment selection and FAQ readback on mobile and desktop (existing illustrated RF guide retained).
 - [x] Preserve storefront pages, catalog, account listings, blog, and supplied imagery.
