@@ -4,6 +4,7 @@ import {getPublicCatalog} from '@/lib/vexa.functions';
 import fullCatalogRaw from './fullCatalog.json';
 import allAccountsRaw from './allAccounts.json';
 import akunPagesMetaRaw from './akunPagesMeta.json';
+import accountReference from './accountReference.json';
 import productDetails from './productDetails.json';
 import productDetailSupplements from './productDetailSupplements.json';
 import jokiDetails from './jokiDetails.json';
@@ -80,7 +81,10 @@ export function getAllCatalogProducts() {
     return [...customOnly, ...baseOrEdited];
 }
 export function getAccountsByGame(game) {
-    return allAccounts[game] || [];
+    return (allAccounts[game] || []).map((account) => ({
+        ...account,
+        description: accountReference.descriptions[account.slug] ?? account.description,
+    }));
 }
 export function getAccountBySlug(game, accountSlug) {
     const list = getAccountsByGame(game);
@@ -92,8 +96,6 @@ export function getAccountPageMeta(game) {
     const entry = akunPagesMeta[game] || akunPagesMeta['mobile-legends'];
     return {
         ...entry,
-        h1: game === 'free-fire'
-            ? 'Jual Beli Akun Free Fire Murah, Aman & Terpercaya'
-            : entry.h1,
+        ...accountReference.pages[game],
     };
 }

@@ -1,4 +1,5 @@
 # Migration roadmap
+- [x] Align six account catalogs and shared detail cards/FAQs with VexaGame; compare all 340 descriptions (24 updated), refresh lower-page copy, and verify six catalog-to-detail flows on desktop/mobile plus filter/search; checkout logic unchanged, not a pixel audit of all 340 pages.
 - [x] Continue shared product-detail alignment: recover presentation metadata from all 184 reference pages, correct initial item selection, joki variant links, sales counts, and guide visibility; all 184 detail URLs render, with eight representative pages tested interactively on desktop/mobile (not a pixel-by-pixel audit of every page).
 - [x] Align account detail pages with the reference: full payment list incl. Vexa Credits, per-game guide cards, complete FAQ with ribbon; verified ML and FF on desktop and mobile.
 - [x] Align shared product-detail presentation, complete FAQs, descriptions from 184 top-up/joki reference pages, and payment logos; verify payment selection and FAQ readback on mobile and desktop (existing illustrated RF guide retained).

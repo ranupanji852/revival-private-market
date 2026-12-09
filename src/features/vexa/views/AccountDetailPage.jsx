@@ -6,7 +6,8 @@ import { TOPUP_DATA } from '../data/topupData';
 import { Link } from '../lib/router';
 import { calculateAdminFee, formatRupiah, VEXA_CREDITS_METHOD, } from '../lib/format';
 import { VexaImage } from '../components/VexaImage';
-import { FaqAccordion } from '../components/FaqAccordion';
+import { AccountFaq } from '../components/AccountFaq';
+import { AccountCard } from '../components/AccountCard';
 import { RibbonTitle } from '../components/RibbonTitle';
 import { saveOrder, updateOrderStatus } from '../lib/orders';
 import { sanitizeOrderId } from '../lib/validation';
@@ -406,34 +407,12 @@ export function AccountDetailPage({ game, accountSlug, }) {
       {recommendations.length > 0 && (<section className="pt-12 pb-6">
           <RibbonTitle title="Rekomendasi Akun" iconSrc="/__l5e/assets-v1/8fb0c068-907c-4326-a7c0-02dadf2f0e33/64a100a29f52_icon-user.webp"/>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
-            {recommendations.map((rec) => (<Link key={rec.code} href={`/beli-akun/${game}/${rec.slug}`} className="rounded-lg bg-glassy hover-glassy border-2 border-primary p-3 sm:p-4 flex flex-col justify-between group">
-                <div>
-                  <div className="aspect-[4/3] w-full rounded-lg overflow-hidden bg-ink/40">
-                    <VexaImage src={rec.picture_url} alt={rec.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"/>
-                  </div>
-                  <h3 className="mt-3 text-xs sm:text-sm font-bold text-foreground line-clamp-2 leading-snug">
-                    {rec.title}
-                  </h3>
-                </div>
-                <div className="mt-3 pt-2 border-t border-foreground/15 tabular-nums">
-                  {rec.original_price && rec.original_price !== rec.total_price && (<p className="text-[11px] text-foreground/50 line-through">{rec.original_price}</p>)}
-                  <p className="text-sm font-extrabold text-brand-orange">{rec.total_price}</p>
-                </div>
-              </Link>))}
+            {recommendations.map((rec) => <AccountCard key={rec.code} account={rec} game={game} />)}
           </div>
         </section>)}
 
       {/* FAQ Section */}
-      {pageMeta.faqs && pageMeta.faqs.length > 0 && (<section id="faq" className="mt-12 md:mt-24">
-          <RibbonTitle title="FAQ" iconSrc="/assets/img/e736ee070e40_question.svg"/>
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-4 items-start mt-9">
-            <h3 className="font-bold text-2xl md:text-5xl leading-[130%]">
-              Punya Pertanyaan? <br /> Kami Punya <br />
-              <span className="text-brand-orange">Jawabannya</span>
-            </h3>
-            <FaqAccordion items={pageMeta.faqs}/>
-          </div>
-        </section>)}
+      <AccountFaq items={pageMeta.faqs} />
 
       {/* Sticky Bottom Order Summary Bar */}
       {!confirmModalOpen && (<OrderSummaryBar formId="order-form" itemName={account.title} qty={1} totalAmount={grandTotal} paymentMethod={selectedPayment} iconUrl={account.picture_url}/>)}

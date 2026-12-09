@@ -1,12 +1,12 @@
 import { VexaControl } from '../components/VexaControl';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, ChevronRight, SlidersHorizontal, RotateCcw, } from 'lucide-react';
+import { Search, ChevronRight, } from 'lucide-react';
 import { getAccountPageMeta, getAccountsByGame, } from '../data/catalog';
 import { Link, useRouter } from '../lib/router';
-import { stripHtml } from '../lib/format';
 import { VexaImage } from '../components/VexaImage';
 import { RibbonTitle } from '../components/RibbonTitle';
-import { FaqAccordion } from '../components/FaqAccordion';
+import { AccountFaq } from '../components/AccountFaq';
+import { AccountCard } from '../components/AccountCard';
 const GAME_LABELS = [
     { key: 'mobile-legends', label: 'Mobile Legends', placeholder: 'Contoh: Sanrio, Collector, KOF, MLVX...' },
     { key: 'free-fire', label: 'Free Fire', placeholder: 'Contoh: SG2, Evo, Bundle, FFVX...' },
@@ -26,6 +26,7 @@ export function BeliAkunPage({ game = 'mobile-legends' }) {
     const [rankFilter, setRankFilter] = useState('');
     const [sortBy, setSortBy] = useState('newest');
     const [visibleLimit, setVisibleLimit] = useState(24);
+    const [filtersOpen, setFiltersOpen] = useState(false);
     useEffect(() => {
         const params = new URLSearchParams(search);
         setQuery(params.get('search') || '');
@@ -79,216 +80,57 @@ export function BeliAkunPage({ game = 'mobile-legends' }) {
     }, [allGameAccounts, query, minPrice, maxPrice, rankFilter, sortBy]);
     const displayedAccounts = filteredAccounts.slice(0, visibleLimit);
     const isML = game === 'mobile-legends';
-    return (<div className="container relative z-10 mx-auto w-full max-w-screen-2xl px-4 md:px-8 2xl:px-6 pt-6 pb-14">
-      {/* Breadcrumb */}
+    return (<div className="container relative z-10 mx-auto w-full max-w-screen-2xl px-4 md:px-8 2xl:px-3 pt-8 pb-14">
       <nav aria-label="breadcrumb" className="mb-4">
-        <ol className="flex items-center text-xs sm:text-sm overflow-x-auto whitespace-nowrap">
-          <li className="flex items-center">
-            <Link href="/" className="text-vexa-tone-36 font-semibold hover:underline">
-              Home
-            </Link>
-            <ChevronRight className="w-4 h-4 mx-1.5 text-foreground/60 shrink-0"/>
-          </li>
-          <li className="flex items-center">
-            <Link href="/produk?category=akun" className="text-foreground/80 hover:text-foreground">
-              Beli Akun
-            </Link>
-            <ChevronRight className="w-4 h-4 mx-1.5 text-foreground/60 shrink-0"/>
-          </li>
-          <li className="text-foreground font-semibold">{gameInfo.label}</li>
+        <ol className="flex items-center text-sm whitespace-nowrap overflow-hidden">
+          <li className="flex items-center"><Link href="/" className="text-vexa-tone-36">Home</Link><ChevronRight className="w-5 h-5 mx-2 shrink-0" /></li>
+          <li className="flex items-center"><Link href="/produk?category=akun">Beli Akun</Link><ChevronRight className="w-5 h-5 mx-2 shrink-0" /></li>
+          <li>{gameInfo.label}</li>
         </ol>
       </nav>
-
-      {/* Switcher Game Akun (6 Game Lengkap) */}
-      <div className="flex flex-wrap gap-2 mb-5">
-        {GAME_LABELS.map((item) => {
-            const active = item.key === game;
-            const totalCount = getAccountsByGame(item.key).length;
-            return (<Link key={item.key} href={`/beli-akun/${item.key}`} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary transition-all tabular-nums ${active ? 'vexa-btn-gradient text-foreground' : 'bg-glassy text-foreground/85 hover:brightness-110'}`}>
-              Akun {item.label} ({totalCount})
-            </Link>);
-        })}
+      <h1 className="text-2xl md:text-3xl font-bold mt-3">{pageMeta.h1}</h1>
+      <p className="my-3 text-xs w-full md:w-[70%]">{pageMeta.desc}</p>
+      <VexaImage src={pageMeta.cover} alt="Beli Akun Cover" className="mt-5 rounded-lg w-full h-auto" />
+      <div className="hidden lg:flex flex-wrap gap-4 pt-3 mb-5">
+        <VexaControl type="button" onClick={() => applyPreset({ max: '200000' })} className="rounded-full py-1.5 px-4 text-sm border-2 border-primary bg-glassy">Jual Beli Akun {isML ? 'ML' : gameInfo.label} 100rban</VexaControl>
+        <VexaControl type="button" onClick={() => applyPreset({ min: '700000' })} className="rounded-full py-1.5 px-4 text-sm border-2 border-primary bg-glassy">Akun {gameInfo.label} Sultan</VexaControl>
+        {isML && ['mythic', 'glory', 'immortal'].map(rank => <VexaControl key={rank} type="button" onClick={() => applyPreset({ rank })} className="rounded-full py-1.5 px-4 text-sm border-2 border-primary bg-glassy capitalize">Akun ML {rank}</VexaControl>)}
       </div>
-
-      {/* Authentic Page Title, Intro Description & Official Cover */}
-      <h1 className="text-2xl md:text-3xl font-extrabold text-foreground">{pageMeta.h1}</h1>
-      <p className="mt-2 text-xs sm:text-sm text-foreground/80 max-w-3xl leading-relaxed">
-        {pageMeta.desc}
-      </p>
-
-      <div className="mt-5 rounded-lg overflow-hidden border border-primary/60">
-        <VexaImage src={pageMeta.cover} alt={pageMeta.h1} className="w-full h-auto max-h-[340px] object-cover"/>
-      </div>
-
-      {/* Quick Filter Preset Chips */}
-      <div className="flex flex-wrap gap-2.5 mt-6">
-        <VexaControl type="button" onClick={() => applyPreset({})} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${!minPrice && !maxPrice && !rankFilter
-            ? 'vexa-btn-gradient text-foreground'
-            : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-          Semua Akun
-        </VexaControl>
-        <VexaControl type="button" onClick={() => applyPreset({ max: '200000' })} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${maxPrice === '200000'
-            ? 'vexa-btn-gradient text-foreground'
-            : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-          Harga &le; Rp 200rb
-        </VexaControl>
-        <VexaControl type="button" onClick={() => applyPreset({ min: '700000' })} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${minPrice === '700000'
-            ? 'vexa-btn-gradient text-foreground'
-            : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-          Akun Sultan (&ge; Rp 700rb)
-        </VexaControl>
-        {isML && (<>
-            <VexaControl type="button" onClick={() => applyPreset({ rank: 'mythic' })} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${rankFilter.toLowerCase() === 'mythic'
-                ? 'vexa-btn-gradient text-foreground'
-                : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-              Akun ML Mythic
-            </VexaControl>
-            <VexaControl type="button" onClick={() => applyPreset({ rank: 'glory' })} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${rankFilter.toLowerCase() === 'glory'
-                ? 'vexa-btn-gradient text-foreground'
-                : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-              Akun ML Glory
-            </VexaControl>
-            <VexaControl type="button" onClick={() => applyPreset({ rank: 'immortal' })} className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold border-2 border-primary cursor-pointer transition-all ${rankFilter.toLowerCase() === 'immortal'
-                ? 'vexa-btn-gradient text-foreground'
-                : 'bg-glassy text-foreground/90 hover:brightness-110'}`}>
-              Akun ML Immortal
-            </VexaControl>
-          </>)}
-      </div>
-
-      {/* Section Header + Search & Price Filter Bar */}
-      <section id="account-section" className="mt-8">
-        <RibbonTitle title={`Katalog Akun ${gameInfo.label} (${filteredAccounts.length})`} iconNode={<Search className="w-6 h-6 lg:w-8 lg:h-8 text-foreground"/>}/>
-
-        <div className="mt-5 rounded-lg border-2 border-primary vexa-panel p-4 sm:p-5">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
-            <div className="lg:col-span-4">
-              <label className="block text-xs font-medium text-foreground/75 mb-1">
-                Cari Skin / Spesifikasi / Kode Akun
-              </label>
-              <div className="relative">
-                <Search className="w-4 h-4 text-foreground/50 absolute left-3 top-1/2 -translate-y-1/2"/>
-                <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={gameInfo.placeholder} className="w-full rounded-lg bg-ink/45 border border-foreground/20 pl-9 pr-3 py-2 text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:border-primary"/>
+      <section id="account-section" className="py-4">
+        <RibbonTitle title="Temukan Akun Lainnya" iconNode={<Search className="w-7 h-10 lg:w-16 lg:h-20 text-brand-pink" />} />
+        <div className="grid lg:grid-cols-4 gap-6 mt-6 items-start">
+          <VexaControl type="button" aria-expanded={filtersOpen} aria-controls="account-filters" onClick={() => setFiltersOpen(v => !v)} className="lg:hidden w-full py-2 px-4 rounded-md vexa-btn-gradient text-sm">{filtersOpen ? 'Sembunyikan Filter' : 'Tampilkan Filter'}</VexaControl>
+          <aside id="account-filters" className={`${filtersOpen ? 'block' : 'hidden'} lg:block px-5 pt-3 pb-5 rounded-lg bg-glassy border-2 border-primary`} style={{ borderColor: 'var(--primary)' }}>
+            <p className="text-xl font-semibold mb-4">Filter</p>
+            <div className="flex flex-col gap-4">
+              {isML && <label className="flex flex-col gap-4">Rank Tertinggi<select value={rankFilter} onChange={e => setRankFilter(e.target.value)} className="bg-ink/40 px-6 py-3 rounded-lg w-full"><option value="">Pilih rank tertinggi</option>{['Master','Grand Master','Epic','Legend','Mythic','Honor','Glory','Immortal'].map(rank => <option key={rank} value={rank.toLowerCase()}>{rank}</option>)}</select></label>}
+              <label className="flex flex-col gap-4">Harga Minimal<input type="number" min={0} value={minPrice} onChange={e => setMinPrice(e.target.value)} placeholder="Rp" className="bg-ink/40 px-6 py-3 rounded-lg w-full" /></label>
+              <label className="flex flex-col gap-4">Harga Maksimal<input type="number" min={0} value={maxPrice} onChange={e => setMaxPrice(e.target.value)} placeholder="Rp" className="bg-ink/40 px-6 py-3 rounded-lg w-full" /></label>
+            </div>
+            <fieldset className="mt-4"><legend>Urutkan Harga</legend>
+              <label className="flex gap-2 mt-3 text-sm"><input type="radio" name="sortPrice" checked={sortBy === 'cheapest'} onChange={() => setSortBy('cheapest')} />Termurah Ke Termahal</label>
+              <label className="flex gap-2 mt-1 text-sm"><input type="radio" name="sortPrice" checked={sortBy === 'expensive'} onChange={() => setSortBy('expensive')} />Termahal Ke Termurah</label>
+            </fieldset>
+            <VexaControl type="button" onClick={() => { setVisibleLimit(24); setFiltersOpen(false); }} className="mt-4 w-full px-4 py-2 rounded-md vexa-btn-gradient text-sm">Filter</VexaControl>
+            <VexaControl type="button" onClick={resetFilters} className="mt-4 w-full px-4 py-1.5 rounded-md bg-glassy border-2 border-primary text-sm">Reset Filter</VexaControl>
+          </aside>
+          <div className="lg:col-span-3 min-w-0">
+            <form onSubmit={e => { e.preventDefault(); setVisibleLimit(24); }} className="flex gap-4 items-center">
+              <div className="flex items-center rounded-md bg-foreground text-ink flex-1 min-w-0 overflow-hidden">
+                <Search className="w-4 h-4 mx-3 shrink-0 opacity-60" />
+                <input aria-label="Cari akun" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Cari Judul Akun, Skin, Effect Recall dll" className="w-full min-w-0 py-3 pr-4 text-sm focus:outline-none" />
               </div>
-            </div>
-
-            <div className="lg:col-span-2">
-              <label className="block text-xs font-medium text-foreground/75 mb-1">
-                Harga Min (Rp)
-              </label>
-              <input type="number" min={0} step={10000} value={minPrice} onChange={(e) => setMinPrice(e.target.value)} placeholder="0" className="w-full rounded-lg bg-ink/45 border border-foreground/20 px-3 py-2 text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:border-primary tabular-nums"/>
-            </div>
-
-            <div className="lg:col-span-2">
-              <label className="block text-xs font-medium text-foreground/75 mb-1">
-                Harga Max (Rp)
-              </label>
-              <input type="number" min={0} step={10000} value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} placeholder="Tanpa batas" className="w-full rounded-lg bg-ink/45 border border-foreground/20 px-3 py-2 text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:border-primary tabular-nums"/>
-            </div>
-
-            <div className="lg:col-span-3">
-              <label className="block text-xs font-medium text-foreground/75 mb-1">
-                <span className="inline-flex items-center gap-1">
-                  <SlidersHorizontal className="w-3.5 h-3.5"/>
-                  Urutkan Harga
-                </span>
-              </label>
-              <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} className="w-full rounded-lg bg-vexa-tone-40 border border-foreground/20 px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary">
-                <option value="newest">Terbaru / Default</option>
-                <option value="cheapest">Harga Termurah</option>
-                <option value="expensive">Harga Termahal</option>
-              </select>
-            </div>
-
-            <div className="lg:col-span-1">
-              <VexaControl type="button" onClick={resetFilters} title="Reset filter" className="w-full py-2 px-3 rounded-lg border border-foreground/20 hover:bg-foreground/10 text-xs font-semibold flex items-center justify-center gap-1 cursor-pointer">
-                <RotateCcw className="w-3.5 h-3.5"/>
-                <span className="lg:hidden">Reset</span>
-              </VexaControl>
-            </div>
+              <VexaControl type="submit" className="py-3 px-6 rounded-md vexa-btn-gradient text-sm shrink-0">Cari</VexaControl>
+            </form>
+            {displayedAccounts.length ? <>
+              <div className="mt-8 grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4">
+                {displayedAccounts.map(account => <AccountCard key={account.code} account={account} game={game} />)}
+              </div>
+              {filteredAccounts.length > visibleLimit && <div className="mt-7 flex justify-center"><VexaControl type="button" onClick={() => setVisibleLimit(v => v + 24)} className="px-6 py-2.5 rounded-md bg-glassy border border-primary text-sm">Tampilkan Lebih Banyak ({displayedAccounts.length} / {filteredAccounts.length})</VexaControl></div>}
+            </> : <div className="py-10 text-center"><p className="font-bold">Tidak Ada Akun yang Cocok</p><VexaControl type="button" onClick={resetFilters} className="mt-4 px-5 py-2 rounded-md vexa-btn-gradient text-sm">Reset Semua Filter</VexaControl></div>}
           </div>
         </div>
-
-        {/* Account Cards Grid */}
-        {displayedAccounts.length > 0 ? (<>
-            <div className="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
-              {displayedAccounts.map((acc) => {
-                const descExcerpt = stripHtml(acc.description);
-                return (<Link key={acc.code} href={`/beli-akun/${game}/${acc.slug}`} className="rounded-lg bg-glassy hover-glassy border-2 border-primary p-3 sm:p-4 flex flex-col justify-between group">
-                    <div>
-                      <div className="relative aspect-[4/3] w-full rounded-lg overflow-hidden bg-ink/40">
-                        <VexaImage src={acc.picture_url} alt={acc.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"/>
-                        <span className="absolute top-2 left-2 px-2 py-0.5 rounded bg-ink/80 border border-primary/75 text-[10px] font-mono font-bold text-foreground">
-                          {acc.code}
-                        </span>
-                      </div>
-
-                      <h2 className="mt-3 text-xs sm:text-sm font-bold text-foreground line-clamp-2 leading-snug">
-                        {acc.title}
-                      </h2>
-
-                      {isML ? (<div className="mt-2 grid grid-cols-2 gap-1 text-[11px] text-foreground/75 tabular-nums">
-                          <span>Hero: {acc.meta_data?.hero_count || '-'}</span>
-                          <span>Skin: {acc.meta_data?.skin_count || '-'}</span>
-                          <span className="col-span-2 truncate text-warning-300/90">
-                            Rank: {acc.meta_data?.max_rank || 'Mythic'}
-                          </span>
-                        </div>) : (<p className="mt-2 text-[11px] text-foreground/70 line-clamp-2 leading-relaxed">
-                          {descExcerpt || 'Akun siap pakai & bergaransi anti-hackback VexaGame'}
-                        </p>)}
-                    </div>
-
-                    <div className="mt-3 pt-2.5 border-t border-foreground/15">
-                      <div className="flex items-end justify-between gap-2 tabular-nums">
-                        <div>
-                          <p className="text-[10px] sm:text-[11px] text-foreground/50 line-through">
-                            {acc.original_price}
-                          </p>
-                          <p className="text-sm sm:text-base font-extrabold text-brand-orange">
-                            {acc.total_price}
-                          </p>
-                        </div>
-                        <span className="px-2.5 py-1 rounded-md vexa-btn-gradient text-[11px] font-bold text-foreground shrink-0">
-                          Beli Akun
-                        </span>
-                      </div>
-                    </div>
-                  </Link>);
-            })}
-            </div>
-
-            {filteredAccounts.length > visibleLimit && (<div className="mt-7 flex justify-center">
-                <VexaControl type="button" onClick={() => setVisibleLimit((v) => v + 24)} className="px-6 py-2.5 rounded-lg bg-glassy hover-glassy border border-primary text-xs sm:text-sm font-bold text-foreground cursor-pointer tabular-nums">
-                  Tampilkan Lebih Banyak ({displayedAccounts.length} / {filteredAccounts.length})
-                </VexaControl>
-              </div>)}
-          </>) : (<div className="mt-8 rounded-lg border-2 border-primary vexa-panel p-10 text-center">
-            <p className="text-lg font-bold text-foreground">Tidak Ada Akun yang Cocok</p>
-            <p className="text-xs sm:text-sm text-foreground/70 mt-1 mb-4">
-              Coba ubah kata kunci pencarian atau rentang harga Anda.
-            </p>
-            <VexaControl type="button" onClick={resetFilters} className="px-5 py-2 rounded-lg vexa-btn-gradient text-xs sm:text-sm font-bold cursor-pointer">
-              Reset Semua Filter
-            </VexaControl>
-          </div>)}
       </section>
-
-      {/* Authentic Per-Game FAQ Section */}
-      {pageMeta.faqs && pageMeta.faqs.length > 0 && (<section className="mt-14">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8 items-start">
-            <div>
-              <h2 className="font-bold text-2xl sm:text-4xl leading-[125%]">
-                Pertanyaan Seputar <br />
-                <span className="text-brand-orange">Beli Akun {gameInfo.label}</span>
-              </h2>
-              <p className="mt-3 text-xs sm:text-sm text-foreground/75 max-w-md">
-                Panduan keamanan transaksi, sistem garansi anti-hackback, hingga tata cara pemesanan
-                akun di VexaGame.
-              </p>
-            </div>
-            <FaqAccordion items={pageMeta.faqs.slice(0, 10)}/>
-          </div>
-        </section>)}
-
+      <AccountFaq items={pageMeta.faqs} />
     </div>);
 }

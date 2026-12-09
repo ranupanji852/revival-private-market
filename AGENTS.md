@@ -40,3 +40,4 @@ use the editor.
 - Keep the source payment and deposit simulation distinct from live payments; the archive has no live gateway or fulfillment integration.
 - Link imported identities only through verified email ownership and the protected identity mapping; roles must remain server controlled.
 - Resolve imported image paths through the asset-pointer registry by exact source filename, including CSS image backgrounds; this preserves listing identity without substituting unrelated screenshots.
+- Apply recovered account copy through a presentation-only baseline and share account cards/FAQs between catalogs and details; this keeps reference content consistent without changing prices, stock, or checkout behavior.
